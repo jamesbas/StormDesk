@@ -6,6 +6,10 @@
 
 > **Demo only.** All sites and the company (Contoso Wireless & Broadcasting) are fictional. Official warnings come from the National Weather Service.
 
+![StormDesk operator console with severe weather warning polygons and color-coded sites on the left, and a decision feed showing automated recommendations and cases needing review on the right.](docs/stormdesk-console.png)
+
+*The StormDesk console shows which sites a warning affects and which recommendations need human review.*
+
 ## What is StormDesk?
 
 During a severe-weather outbreak, a network operations center (NOC) for a wireless carrier or broadcaster gets **hundreds of National Weather Service alerts per hour**. Each one may touch dozens of its cell towers, TV transmitters and data centers. For every alert × site pair someone has to decide what to do:
