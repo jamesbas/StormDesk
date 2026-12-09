@@ -1,0 +1,74 @@
+{% set labels = {'noc_briefing': 'NOC shift briefing', 'customer_notice': 'Customer notice', 'onair_crawl': 'On-air crawl'} %}
+<div id="briefings">
+  <div class="panel-head">
+    <h3>Briefings <span class="muted small">GPT-6.2 Sol writes · Decision 1.1 checks grounding</span></h3>
+    <button class="btn small" hx-get="/ui/briefings" hx-target="#briefings" hx-swap="outerHTML">Refresh</button>
+  </div>
+  {% if notice %}<div class="banner ok">{{ notice }}</div>{% endif %}
+  {% if error %}<div class="banner bad">{{ error }}</div>{% endif %}
+
+  {% for alert in board %}
+    <article class="brief-card">
+      <header>
+        <b>{{ alert.event }}</b>
+        {% if alert.trigger_reason %}<span class="chip">{{ alert.trigger_reason | replace('_', ' ') }}</span>{% endif %}
+        <div class="muted small">{{ alert.headline }}</div>
+      </header>
+      <div class="brief-grid">
+        {% for kind, rows in alert.attempts.items() %}
+          {% set current = rows[-1] %}
+          <section class="brief">
+            <h4>
+              {{ labels.get(kind, kind) }}
+              <span class="badge status-{{ current.status }}">{{ current.status }}</span>
+              <span class="grounded {{ 'ok' if current.status == 'PUBLISHED' else 'bad' }}" title="P(every claim supported by the alert and site data)">grounded {{ current.grounded_prob | prob }}</span>
+              {% if current.attempt > 1 %}<span class="chip">regenerated</span>{% endif %}
+            </h4>
+            <div class="brief-text">{{ current.content_md }}</div>
+            {% if rows | length > 1 %}
+              <details>
+                <summary>Attempt 1 was {{ rows[0].status }} (grounded {{ rows[0].grounded_prob | prob }}) — show</summary>
+                <div class="brief-text struck">{{ rows[0].content_md }}</div>
+              </details>
+            {% endif %}
+          </section>
+        {% endfor %}
+      </div>
+      <footer class="brief-actions">
+        <form hx-post="/ui/briefings/generate" hx-target="#briefings" hx-swap="outerHTML" hx-disabled-elt="find button">
+          <input type="hidden" name="alert_id" value="{{ alert.alert_id }}">
+          <button class="btn small" type="submit">Regenerate</button>
+        </form>
+        <form hx-post="/ui/briefings/tamper" hx-target="#tamper-{{ loop.index }}" hx-disabled-elt="find button">
+          <input type="hidden" name="alert_id" value="{{ alert.alert_id }}">
+          <button class="btn small danger" type="submit">Test: inject an ungrounded claim</button>
+        </form>
+        <div id="tamper-{{ loop.index }}" class="tamper"></div>
+      </footer>
+    </article>
+  {% else %}
+    <p class="muted pad">No briefings yet. They are written only when a site's impact score reaches the threshold, or on request below.</p>
+  {% endfor %}
+
+  {% if unbriefed %}
+    <h3 class="section">Alerts without a briefing</h3>
+    <table class="grid">
+      <thead><tr><th>Alert</th><th>Max impact</th><th>Why no LLM call</th><th></th></tr></thead>
+      <tbody>
+        {% for a in unbriefed %}
+          <tr>
+            <td><b>{{ a.event }}</b><div class="muted small">{{ a.headline }}</div></td>
+            <td class="mono">{{ a.max_impact | prob }}</td>
+            <td class="small">{{ a.reason | replace('_', ' ') }}</td>
+            <td>
+              <form hx-post="/ui/briefings/generate" hx-target="#briefings" hx-swap="outerHTML" hx-disabled-elt="find button">
+                <input type="hidden" name="alert_id" value="{{ a.alert_id }}">
+                <button class="btn small" type="submit">Generate briefing</button>
+              </form>
+            </td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% endif %}
+</div>

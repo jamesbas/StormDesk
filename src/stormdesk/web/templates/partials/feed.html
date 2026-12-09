@@ -1,0 +1,37 @@
+<div id="feed" hx-get="/ui/feed" hx-trigger="every 3s" hx-swap="outerHTML">
+  {% set total = counts.values() | sum %}
+  {% set automated = counts.get('AUTO', 0) %}
+  <div class="stats">
+    <div class="stat"><b>{{ total }}</b><span>decisions</span></div>
+    <div class="stat good"><b>{{ automated }}</b><span>auto</span></div>
+    <div class="stat warn"><b>{{ counts.get('REVIEW', 0) }}</b><span>review</span></div>
+    <div class="stat"><b>{{ counts.get('APPROVED', 0) + counts.get('OVERRIDDEN', 0) }}</b><span>reviewed</span></div>
+    <div class="stat"><b>{{ (automated / total) | pct if total else '–' }}</b><span>automated</span></div>
+  </div>
+  <table class="grid">
+    <thead>
+      <tr><th>ET</th><th>Site / alert</th><th>Action</th><th>Impact</th><th>Top p</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      {% for d in decisions %}
+        <tr>
+          <td class="mono small">{{ d.created_utc | local_time }}</td>
+          <td>
+            <span class="mono">{{ d.site_code }}</span> <span class="muted small">{{ d.site_name }}</span>
+            <div class="muted small">{{ d.event }}</div>
+          </td>
+          <td><span class="chip action-{{ d.override_action or d.action }}">{{ (d.override_action or d.action) | replace('_', ' ') }}</span></td>
+          <td class="nowrap">
+            <div class="meter" title="{{ d.impact_score | prob }} of 3"><i style="width: {{ ((d.impact_score or 0) / 3 * 100) | round }}%"></i></div>
+            <span class="small mono">{{ d.impact_score | prob }}</span>
+          </td>
+          <td class="mono">{{ d.action_prob | prob }}</td>
+          <td><span class="badge status-{{ d.status }}">{{ 'NEEDS REVIEW' if d.status == 'REVIEW' else d.status }}</span></td>
+        </tr>
+      {% else %}
+        <tr><td colspan="6" class="muted pad">No decisions yet. Start a replay from Admin, or wait for the ingest job.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p class="muted small pad">Auto-refreshes every 3 s · latest 40</p>
+</div>

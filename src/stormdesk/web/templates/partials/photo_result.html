@@ -1,0 +1,32 @@
+{% if error %}
+  <div class="banner bad">{{ error }}</div>
+{% else %}
+  <div class="photo-result">
+    <img src="{{ preview }}" alt="Uploaded field photo">
+    <div class="photo-scores">
+      <div class="muted small">
+        {% if result.site %}<span class="mono">{{ result.site.site_code }}</span> · {{ result.site.site_type }} · {% endif %}
+        check #{{ check_id }} · {{ result.latency_ms | ms }}{% if result.input_tokens %} · {{ result.input_tokens }} tokens{% endif %}
+      </div>
+      {% for label, value in [('Structural damage', result.damage), ('Flooding', result.flooding), ('Downed line / tree on lines', result.downed_line)] %}
+        <div class="score-row">
+          <span>{{ label }}</span>
+          <div class="meter wide {{ 'hot' if value >= 0.5 }}"><i style="width: {{ (value * 100) | round }}%"></i></div>
+          <b class="mono">{{ value | prob }}</b>
+        </div>
+      {% endfor %}
+      <div class="score-row">
+        <span>Severity</span>
+        <div class="meter wide {{ 'hot' if result.severity >= 1.5 }}"><i style="width: {{ (result.severity / 3 * 100) | round }}%"></i></div>
+        <b class="mono">{{ result.severity | prob }}</b>
+      </div>
+      <div class="muted small">≈ {{ result.severity_level }}</div>
+      <div class="score-row">
+        <span>Photo usable?</span>
+        <span class="chip">{{ result.usable | replace('_', ' ') }}</span>
+        <b class="mono">{{ result.usable_prob | prob }}</b>
+      </div>
+      <details><summary>Raw Decision 1.1 response</summary><pre class="raw">{{ raw }}</pre></details>
+    </div>
+  </div>
+{% endif %}

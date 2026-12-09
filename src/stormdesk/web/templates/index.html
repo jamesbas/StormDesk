@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}StormDesk · Console{% endblock %}
+{% block main_class %}console{% endblock %}
+{% block main %}
+<section class="map-pane" aria-label="Site map">
+  <div id="map"></div>
+  <div class="map-legend">
+    {% for action in actions %}
+      <span><i class="dot action-{{ action }}"></i>{{ action | replace('_', ' ') }}</span>
+    {% endfor %}
+    <span><i class="dot action-none"></i>no active alert</span>
+    <span id="map-meta" class="muted"></span>
+  </div>
+</section>
+
+<section class="side-pane">
+  {% if not decision_ready %}
+    <div class="banner warn">FOUNDRY_ENDPOINT is not configured: decisions, photo checks, and replay are disabled.</div>
+  {% endif %}
+  <nav class="tabs" role="tablist">
+    <button class="tab active" hx-get="/ui/feed" hx-target="#panel">Decision feed</button>
+    <button class="tab" hx-get="/ui/review" hx-target="#panel">Review queue</button>
+    <button class="tab" hx-get="/ui/briefings" hx-target="#panel">Briefings</button>
+    <button class="tab" hx-get="/ui/photo" hx-target="#panel">Photo check</button>
+    <button class="tab" hx-get="/ui/economics" hx-target="#panel">Economics</button>
+  </nav>
+  <div id="panel" hx-get="/ui/feed" hx-trigger="load">
+    <p class="muted pad">Loading…</p>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', path='leaflet/leaflet.js') }}"></script>
+<script src="{{ url_for('static', path='app.js') }}?v={{ asset_version }}"></script>
+{% endblock %}

@@ -1,0 +1,5 @@
+{% if replay.state == 'running' %}
+  <a href="/admin" class="pill running"><i></i>REPLAY {{ replay.processed }}/{{ replay.total }} · {{ replay.speed }}×</a>
+{% else %}
+  <a href="/admin" class="pill"><i></i>LIVE NWS</a>
+{% endif %}

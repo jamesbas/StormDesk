@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local config / azd state (never commit secrets)
+.env
+.azure/
+
+# Eval: commit the Markdown reports (small, linked from README); raw per-call output stays local
+eval/reports/*.predictions.jsonl
+
+# Downloaded reference data (scripts/generate_demo_data.py)
+.cache/

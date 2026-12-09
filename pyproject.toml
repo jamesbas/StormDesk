@@ -1,0 +1,93 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stormdesk"
+version = "0.1.0"
+description = "Severe-weather impact desk powered by Microsoft Decision 1.1 and GPT-6.2 Sol (demo)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi==0.165.0",
+    "python-multipart==0.0.34",
+    "uvicorn[standard]==0.55.0",
+    "jinja2==3.1.6",
+    "httpx==0.29.0",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.3",
+    "azure-identity==1.27.1",
+    "openai==3.61.0",
+    "pyodbc==5.5.0",
+    "tenacity==9.2.1",
+    "opentelemetry-api==1.45.3",
+    "opentelemetry-sdk==1.45.3",
+    "azure-monitor-opentelemetry==1.8.12",
+    "shapely==2.2.0",
+    "tzdata==2026.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "respx==0.23.1",
+    "ruff==0.17.6",
+    "mypy==2.4.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stormdesk"]
+
+# ---------- ruff ----------
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "infra/hooks", "eval"]
+extend-exclude = [".azure"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "I",        # isort
+    "B",        # bugbear
+    "UP",       # pyupgrade
+    "SIM",      # simplify
+    "ASYNC",    # async pitfalls
+    "S",        # bandit (secrets, injection)
+    "RUF",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"src/tests/**" = ["S101", "S608"]
+"scripts/**" = ["S311"]  # seeded random for reproducible fictional demo data
+"eval/build_cases.py" = ["S311", "E501"]  # seeded random; dense, hand-reviewed case data
+
+# ---------- mypy ----------
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src", "infra/hooks", "scripts", "eval"]
+mypy_path = ["src", "infra/hooks", "scripts", "eval", "src/tests"]
+explicit_package_bases = true
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["shapely.*"]
+ignore_missing_imports = true
+
+# pyodbc ships a single-file pyodbc.pyi without a PEP 561 py.typed marker, so mypy cannot use it.
+[[tool.mypy.overrides]]
+module = ["pyodbc"]
+ignore_missing_imports = true
+
+# ---------- pytest ----------
+[tool.pytest.ini_options]
+minversion = "9.0"
+testpaths = ["src/tests"]
+pythonpath = ["src", "infra/hooks", "eval", "src/tests"]
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+markers = [
+    "live: calls real Azure / NWS endpoints; deselect with -m 'not live'",
+    "sql: needs SQL Server (LocalDB by default, or STORMDESK_TEST_SQL); skips if unreachable",
+]

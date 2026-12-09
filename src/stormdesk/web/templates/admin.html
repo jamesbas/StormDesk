@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}StormDesk · Admin{% endblock %}
+{% block main_class %}admin{% endblock %}
+{% block main %}
+<section class="card">
+  <h2>Auto-execute threshold</h2>
+  <p class="muted">
+    A decision runs automatically only when its top action probability meets this threshold
+    (and the action is not <code>dispatch_crew</code> or <code>cannot_tell</code>, and
+    <code>info_sufficient ≥ 0.6</code>). Saving writes a new <code>site_impact</code> policy version.
+    <strong>You set the risk appetite, not the model.</strong>
+  </p>
+  {% include "partials/threshold_card.html" %}
+</section>
+
+<section class="card">
+  <h2>Replay</h2>
+  <p class="muted">Play a recorded or synthetic outbreak through the full pipeline (decide → brief → verify).</p>
+  <form class="replay-form" hx-post="/admin/replay/start" hx-target="#replay-status">
+    <label>File
+      <select name="file">
+        {% for name in replay_files %}
+          <option value="{{ name }}" {{ 'selected' if name == default_file }}>{{ name }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>Speed
+      <select name="speed">
+        {% for s in [1, 5, 10, 30, 60] %}
+          <option value="{{ s }}" {{ 'selected' if s == default_speed }}>{{ s }}×</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" name="keep_ids" value="true"> keep alert ids (idempotent)</label>
+    <button class="btn primary" type="submit">Start</button>
+    <button class="btn" type="button" hx-post="/admin/replay/stop" hx-target="#replay-status">Stop</button>
+  </form>
+  <div id="replay-status">{% include "partials/replay_status.html" %}</div>
+</section>
+{% endblock %}

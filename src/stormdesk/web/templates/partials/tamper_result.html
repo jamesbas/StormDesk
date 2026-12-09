@@ -1,0 +1,17 @@
+{% if error %}
+  <div class="banner bad">{{ error }}</div>
+{% else %}
+  <div class="tamper-result">
+    <div class="muted small">Appended: “{{ claim }}”</div>
+    <div class="tamper-row">
+      <span>As published: <b class="grounded {{ 'ok' if original.passed else 'bad' }}">grounded {{ original.grounded_prob | prob }}</b></span>
+      <span>With the claim: <b class="grounded {{ 'ok' if tampered.passed else 'bad' }}">grounded {{ tampered.grounded_prob | prob }}</b></span>
+      <span class="muted">publish threshold {{ threshold | prob }}</span>
+    </div>
+    {% if not tampered.passed %}
+      <div class="banner ok">Caught: Decision 1.1 rejects the unsupported claim. The pipeline would regenerate once, then flag it.</div>
+    {% else %}
+      <div class="banner warn">Not caught at this threshold. Review the grounding policy.</div>
+    {% endif %}
+  </div>
+{% endif %}

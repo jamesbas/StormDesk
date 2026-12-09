@@ -1,0 +1,501 @@
+site_code,site_type,name,state_code,county_fips,latitude,longitude,backup_power,elevation_ft,flood_zone,tower_height_ft,customers_served,criticality
+CW-IN-0011,broadcast_tx,Allen County TV Transmitter 01,IN,018003,41.0081,-85.02162,generator_fixed,710,0,890,,4
+CW-IN-0016,cell_macro,Allen County Macro 01,IN,018003,41.06272,-85.22794,battery_4h,655,0,130,9600,2
+CW-IN-0017,cell_macro,Allen County Macro 02,IN,018003,41.08984,-85.27883,battery_4h,825,0,190,18200,3
+CW-IN-0019,cell_small,Allen County Small Cell 01,IN,018003,41.02622,-85.07367,battery_4h,840,1,30,750,1
+CW-IN-0023,cell_small,Allen County Small Cell 02,IN,018003,41.11553,-85.27744,battery_4h,990,0,40,1350,1
+CW-IN-0060,cell_small,Allen County Small Cell 03,IN,018003,40.94791,-85.32668,none,690,0,40,2300,1
+CW-IN-0066,cell_small,Allen County Small Cell 04,IN,018003,41.08054,-85.21789,battery_4h,915,0,40,2550,1
+CW-IN-0073,cell_macro,Benton County Macro 01,IN,018007,40.60128,-87.30606,battery_4h,640,0,100,10100,3
+CW-IN-0076,cell_macro,Boone County Macro 01,IN,018011,40.0128,-86.52839,none,635,0,140,2100,1
+CW-IN-0091,cell_small,Brown County Small Cell 01,IN,018013,39.20752,-86.10745,battery_4h,865,0,45,1800,1
+CW-IN-0103,cell_macro,Cass County Macro 01,IN,018017,40.72242,-86.3562,generator_fixed,765,1,110,10700,3
+CW-IN-0107,cell_small,Cass County Small Cell 01,IN,018017,40.69607,-86.18115,none,725,0,25,2200,1
+CW-IN-0129,cell_macro,Clark County Macro 01,IN,018019,38.55984,-85.5404,generator_portable,765,1,160,3700,2
+CW-IN-0131,cell_macro,Clay County Macro 01,IN,018021,39.21673,-87.07473,generator_fixed,775,0,290,11900,3
+CW-IN-0134,cell_macro,Dearborn County Macro 01,IN,018029,39.2392,-84.97674,none,925,0,300,9000,3
+CW-IN-0136,cell_macro,DeKalb County Macro 01,IN,018033,41.27679,-84.93125,battery_4h,920,0,310,5400,3
+CW-IN-0152,cell_macro,Delaware County Macro 01,IN,018035,40.24199,-85.50322,battery_4h,955,0,130,7200,4
+CW-IN-0172,cell_macro,Fayette County Macro 01,IN,018041,39.63304,-85.06742,none,565,0,110,11800,4
+CW-IN-0211,cell_macro,Floyd County Macro 01,IN,018043,38.33913,-85.86621,battery_4h,595,0,300,10300,2
+CW-IN-0219,cell_macro,Franklin County Macro 01,IN,018047,39.3515,-85.24265,none,980,1,110,3600,3
+CW-IN-0220,cell_macro,Fulton County Macro 01,IN,018049,40.92533,-86.39962,generator_portable,800,0,210,4200,3
+CW-IN-0239,cell_macro,Gibson County Macro 01,IN,018051,38.28682,-87.61323,generator_portable,655,0,300,5700,2
+CW-IN-0246,cell_macro,Grant County Macro 01,IN,018053,40.58069,-85.66388,generator_portable,865,0,280,11700,3
+CW-IN-0248,cell_macro,Hamilton County Macro 01,IN,018057,40.03102,-86.01189,none,900,0,250,23100,2
+CW-IN-0250,cell_macro,Hamilton County Macro 02,IN,018057,40.15701,-86.17409,generator_fixed,690,0,200,12400,4
+CW-IN-0261,cell_small,Hamilton County Small Cell 01,IN,018057,40.09346,-86.20856,battery_4h,800,0,50,1800,1
+CW-IN-0273,cell_small,Hamilton County Small Cell 02,IN,018057,40.19521,-85.92475,battery_4h,685,0,60,3500,2
+CW-IN-0278,cell_small,Hamilton County Small Cell 03,IN,018057,39.95652,-86.21596,none,695,0,50,2900,1
+CW-IN-0284,cell_small,Hamilton County Small Cell 04,IN,018057,40.20053,-86.05539,battery_4h,865,0,45,2600,1
+CW-IN-0287,cell_small,Hamilton County Small Cell 05,IN,018057,40.08864,-86.19617,none,655,0,30,3550,1
+CW-IN-0294,cell_macro,Hancock County Macro 01,IN,018059,39.86412,-85.93136,generator_fixed,480,0,120,5700,2
+CW-IN-0296,cell_macro,Hendricks County Macro 01,IN,018063,39.68304,-86.57168,generator_fixed,1030,0,170,6900,2
+CW-IN-0299,cell_macro,Henry County Macro 01,IN,018065,39.81706,-85.26288,battery_4h,650,0,230,5100,3
+CW-IN-0303,cell_macro,Howard County Macro 01,IN,018067,40.48195,-86.0136,battery_4h,625,0,260,2700,2
+CW-IN-0309,cell_macro,Howard County Macro 02,IN,018067,40.49999,-85.99548,generator_fixed,850,0,240,8300,3
+CW-IN-0313,cell_small,Howard County Small Cell 01,IN,018067,40.39932,-86.25661,battery_4h,800,0,25,2350,2
+CW-IN-0314,cell_macro,Jasper County Macro 01,IN,018073,40.92652,-87.21159,generator_fixed,795,0,100,9100,1
+CW-IN-0326,cell_macro,Jay County Macro 01,IN,018075,40.52693,-84.93145,none,850,0,170,9200,2
+CW-IN-0329,cell_small,Jay County Small Cell 01,IN,018075,40.36594,-85.13988,battery_4h,630,1,60,2800,1
+CW-IN-0333,cell_macro,Johnson County Macro 01,IN,018081,39.40441,-86.23097,generator_fixed,590,0,180,3900,2
+CW-IN-0349,cell_macro,Johnson County Macro 02,IN,018081,39.36398,-86.08845,none,790,0,310,3100,2
+CW-IN-0356,cell_macro,Knox County Macro 01,IN,018083,38.88724,-87.13234,generator_fixed,870,0,270,2100,3
+CW-IN-0362,cell_macro,Kosciusko County Macro 01,IN,018085,41.05358,-85.79197,battery_4h,695,0,320,1800,4
+CW-IN-0371,cell_macro,LaGrange County Macro 01,IN,018087,41.6726,-85.26945,battery_4h,570,0,210,8000,2
+CW-IN-0375,cell_macro,Lake County Macro 01,IN,018089,41.35906,-87.29812,battery_4h,1010,0,260,22700,3
+CW-IN-0378,cell_macro,Lake County Macro 02,IN,018089,41.23584,-87.33523,generator_fixed,665,0,200,6900,3
+CW-IN-0379,cell_macro,Lake County Macro 03,IN,018089,41.35868,-87.47436,battery_4h,580,0,210,21400,2
+CW-IN-0386,cell_macro,Lake County Macro 04,IN,018089,41.48657,-87.47633,generator_portable,640,0,130,16800,2
+CW-IN-0403,cell_macro,Lake County Macro 05,IN,018089,41.34186,-87.45657,battery_4h,785,0,230,12400,2
+CW-IN-0411,cell_small,Lake County Small Cell 01,IN,018089,41.37288,-87.4541,none,735,0,25,1200,2
+CW-IN-0417,cell_small,Lake County Small Cell 02,IN,018089,41.44793,-87.49794,none,545,0,55,3400,1
+CW-IN-0424,cell_small,Lake County Small Cell 03,IN,018089,41.40672,-87.38645,battery_4h,635,0,40,3400,1
+CW-IN-0433,cell_macro,LaPorte County Macro 01,IN,018091,41.31712,-86.84166,battery_4h,710,0,300,5300,2
+CW-IN-0443,cell_macro,Lawrence County Macro 01,IN,018093,38.82798,-86.56038,battery_4h,870,0,260,9600,2
+CW-IN-0447,cell_macro,Madison County Macro 01,IN,018095,40.27491,-85.76129,battery_4h,580,0,170,3500,3
+CW-IN-0466,broadcast_tx,Marion County TV Transmitter 01,IN,018097,39.67992,-86.15809,generator_fixed,800,0,800,,4
+CW-IN-0481,cell_macro,Marion County Macro 01,IN,018097,39.75581,-85.97546,none,790,0,180,10000,2
+CW-IN-0492,cell_macro,Marion County Macro 02,IN,018097,39.64746,-86.13465,battery_4h,715,0,100,16300,3
+CW-IN-0493,cell_macro,Marion County Macro 03,IN,018097,39.70041,-86.31369,none,830,0,320,22700,4
+CW-IN-0498,data_center,Marion County Data Center 01,IN,018097,39.7015,-86.20335,generator_fixed,740,0,,307000,4
+CW-IN-0513,cell_macro,Marshall County Macro 01,IN,018099,41.4327,-86.14693,battery_4h,765,0,180,6400,1
+CW-IN-0518,cell_small,Marshall County Small Cell 01,IN,018099,41.44588,-86.39533,battery_4h,765,0,30,1600,1
+CW-IN-0522,cell_macro,Monroe County Macro 01,IN,018105,39.07628,-86.44654,battery_4h,900,0,170,7500,3
+CW-IN-0527,cell_macro,Monroe County Macro 02,IN,018105,39.24068,-86.60582,battery_4h,635,1,240,23000,2
+CW-IN-0532,cell_macro,Monroe County Macro 03,IN,018105,39.1365,-86.56445,battery_4h,585,0,300,20400,1
+CW-IN-0542,cell_macro,Morgan County Macro 01,IN,018109,39.59385,-86.39437,generator_portable,870,1,240,3400,3
+CW-IN-0548,cell_small,Morgan County Small Cell 01,IN,018109,39.54869,-86.56128,battery_4h,670,0,45,3200,2
+CW-IN-0555,cell_macro,Orange County Macro 01,IN,018117,38.42283,-86.3189,generator_portable,600,1,300,2700,2
+CW-IN-0562,cell_macro,Orange County Macro 02,IN,018117,38.40215,-86.6183,battery_4h,610,0,160,6300,2
+CW-IN-0574,cell_macro,Owen County Macro 01,IN,018119,39.34879,-86.66057,battery_4h,820,1,220,7500,1
+CW-IN-0589,cell_macro,Parke County Macro 01,IN,018121,39.76479,-87.33164,battery_4h,650,0,110,5500,2
+CW-IN-0590,cell_macro,Parke County Macro 02,IN,018121,39.68623,-87.19359,battery_4h,630,0,160,4500,3
+CW-IN-0597,cell_macro,Perry County Macro 01,IN,018123,38.12655,-86.66369,generator_fixed,910,0,270,7100,3
+CW-IN-0603,cell_macro,Perry County Macro 02,IN,018123,38.01924,-86.72233,generator_fixed,780,0,200,9400,3
+CW-IN-0604,cell_macro,Porter County Macro 01,IN,018127,41.41689,-87.08617,none,570,0,180,5900,2
+CW-IN-0617,cell_small,Porter County Small Cell 01,IN,018127,41.34239,-86.9676,battery_4h,725,0,45,2400,1
+CW-IN-0622,cell_macro,Posey County Macro 01,IN,018129,37.96964,-87.89545,generator_fixed,605,0,220,10000,4
+CW-IN-0634,cell_macro,Putnam County Macro 01,IN,018133,39.50942,-86.98286,battery_4h,705,0,280,2900,1
+CW-IN-0647,cell_macro,Putnam County Macro 02,IN,018133,39.76548,-86.81781,generator_portable,835,0,130,2100,4
+CW-IN-0659,cell_macro,Randolph County Macro 01,IN,018135,40.19133,-85.02659,none,520,0,190,3300,3
+CW-IN-0663,cell_macro,Rush County Macro 01,IN,018139,39.60603,-85.38696,battery_4h,600,0,280,11400,2
+CW-IN-0674,broadcast_tx,St. Joseph County TV Transmitter 01,IN,018141,41.58655,-86.48691,generator_fixed,900,0,1340,,4
+CW-IN-0675,cell_macro,St. Joseph County Macro 01,IN,018141,41.53934,-86.25975,generator_fixed,660,0,240,20300,1
+CW-IN-0695,cell_macro,St. Joseph County Macro 02,IN,018141,41.57416,-86.17643,generator_portable,715,0,230,12300,2
+CW-IN-0710,cell_small,St. Joseph County Small Cell 01,IN,018141,41.66841,-86.14025,battery_4h,740,0,35,1450,1
+CW-IN-0735,cell_macro,Scott County Macro 01,IN,018143,38.65965,-85.60561,battery_4h,730,0,140,11400,2
+CW-IN-0755,cell_macro,Scott County Macro 02,IN,018143,38.61036,-85.74323,none,820,1,310,8000,3
+CW-IN-0756,cell_macro,Shelby County Macro 01,IN,018145,39.47943,-85.89708,generator_fixed,630,0,290,9400,2
+CW-IN-0757,cell_macro,Spencer County Macro 01,IN,018147,37.95433,-87.1152,generator_fixed,590,1,310,4300,1
+CW-IN-0791,cell_macro,Spencer County Macro 02,IN,018147,38.04327,-87.01526,generator_portable,820,1,170,6900,2
+CW-IN-0796,cell_macro,Starke County Macro 01,IN,018149,41.32064,-86.47224,battery_4h,665,1,190,8800,3
+CW-IN-0806,cell_macro,Switzerland County Macro 01,IN,018155,38.8188,-85.14903,battery_4h,795,0,170,9900,3
+CW-IN-0809,cell_macro,Tippecanoe County Macro 01,IN,018157,40.29546,-86.90057,battery_4h,550,0,160,16900,2
+CW-IN-0814,cell_small,Tippecanoe County Small Cell 01,IN,018157,40.47273,-86.77112,battery_4h,600,0,55,3500,1
+CW-IN-0820,cell_small,Tippecanoe County Small Cell 02,IN,018157,40.43565,-87.02783,battery_4h,695,0,55,800,1
+CW-IN-0828,cell_macro,Tipton County Macro 01,IN,018159,40.27501,-86.1017,battery_4h,660,0,290,4600,3
+CW-IN-0865,cell_macro,Tipton County Macro 02,IN,018159,40.36849,-86.03846,battery_4h,610,0,200,11700,2
+CW-IN-0884,broadcast_tx,Vanderburgh County TV Transmitter 01,IN,018163,37.96458,-87.66052,generator_fixed,740,0,900,,4
+CW-IN-0894,cell_macro,Vanderburgh County Macro 01,IN,018163,38.10386,-87.54955,battery_4h,525,0,190,14000,2
+CW-IN-0898,cell_macro,Vanderburgh County Macro 02,IN,018163,38.06634,-87.68391,battery_4h,660,0,100,20400,3
+CW-IN-0903,cell_small,Vanderburgh County Small Cell 01,IN,018163,38.11717,-87.60454,battery_4h,710,0,35,1150,2
+CW-IN-0906,cell_small,Vanderburgh County Small Cell 02,IN,018163,38.12425,-87.48824,battery_4h,645,0,50,950,1
+CW-IN-0930,cell_small,Vanderburgh County Small Cell 03,IN,018163,37.97026,-87.52826,battery_4h,650,0,30,2650,2
+CW-IN-0950,cell_macro,Warren County Macro 01,IN,018171,40.43423,-87.12261,battery_4h,560,0,240,6200,2
+CW-IN-0954,cell_macro,Warrick County Macro 01,IN,018173,38.12506,-87.304,battery_4h,775,0,160,7300,2
+CW-IN-0961,cell_macro,Warrick County Macro 02,IN,018173,37.91516,-87.2866,generator_fixed,795,0,290,7400,1
+CW-IN-0972,cell_macro,Wells County Macro 01,IN,018179,40.58081,-85.43031,generator_fixed,545,0,210,9000,2
+CW-IN-0977,cell_macro,White County Macro 01,IN,018181,40.90042,-86.76272,generator_portable,740,0,240,9000,2
+CW-IN-0978,cell_macro,White County Macro 02,IN,018181,40.79807,-86.92502,generator_fixed,735,0,160,11800,2
+CW-IN-0979,cell_macro,Whitley County Macro 01,IN,018183,41.11685,-85.36016,generator_fixed,585,0,250,2700,4
+CW-KY-0047,cell_macro,Adair County Macro 01,KY,021001,37.16834,-85.17079,generator_fixed,885,1,130,6500,3
+CW-KY-0057,cell_macro,Allen County Macro 01,KY,021003,36.79824,-86.19628,generator_portable,845,0,120,6100,3
+CW-KY-0058,cell_macro,Bath County Macro 01,KY,021011,38.23816,-83.81457,battery_4h,900,0,320,10500,1
+CW-KY-0072,cell_macro,Bath County Macro 02,KY,021011,38.08944,-83.77033,battery_4h,1105,0,270,11300,3
+CW-KY-0096,cell_macro,Boone County Macro 01,KY,021015,39.06201,-84.83747,battery_4h,635,0,190,6900,3
+CW-KY-0102,cell_macro,Boone County Macro 02,KY,021015,38.8434,-84.69121,battery_4h,635,0,290,21500,3
+CW-KY-0120,cell_macro,Boone County Macro 03,KY,021015,38.95072,-84.72324,generator_fixed,665,0,250,21900,2
+CW-KY-0124,cell_small,Boone County Small Cell 01,KY,021015,38.86774,-84.75228,battery_4h,860,0,35,2900,1
+CW-KY-0127,cell_small,Boone County Small Cell 02,KY,021015,39.05096,-84.71861,none,635,0,45,2600,1
+CW-KY-0138,cell_macro,Boyle County Macro 01,KY,021021,37.63237,-84.86128,generator_portable,625,0,290,11200,2
+CW-KY-0142,cell_macro,Boyle County Macro 02,KY,021021,37.64525,-84.85464,battery_4h,615,0,180,10200,3
+CW-KY-0144,cell_macro,Breathitt County Macro 01,KY,021025,37.37581,-83.35096,generator_fixed,1210,0,270,9400,1
+CW-KY-0162,cell_macro,Calloway County Macro 01,KY,021035,36.73877,-88.23614,none,525,0,210,9600,1
+CW-KY-0169,cell_macro,Carlisle County Macro 01,KY,021039,36.79644,-88.84977,battery_4h,770,0,190,6100,3
+CW-KY-0170,cell_macro,Carter County Macro 01,KY,021043,38.21455,-83.03995,battery_4h,1280,0,190,5000,2
+CW-KY-0175,cell_macro,Carter County Macro 02,KY,021043,38.28468,-83.21942,battery_4h,1450,0,210,4600,3
+CW-KY-0181,cell_macro,Christian County Macro 01,KY,021047,36.89744,-87.36387,battery_4h,585,0,120,2600,2
+CW-KY-0186,cell_macro,Cumberland County Macro 01,KY,021057,36.85298,-85.3515,battery_4h,580,0,220,10400,4
+CW-KY-0189,cell_macro,Daviess County Macro 01,KY,021059,37.60602,-87.16267,battery_4h,845,0,160,9900,2
+CW-KY-0224,cell_macro,Daviess County Macro 02,KY,021059,37.83433,-87.26724,battery_4h,705,0,140,7600,2
+CW-KY-0226,cell_macro,Daviess County Macro 03,KY,021059,37.78498,-86.91525,battery_4h,670,0,210,17800,3
+CW-KY-0227,cell_macro,Elliott County Macro 01,KY,021063,38.06055,-83.00537,generator_fixed,1640,1,190,8700,2
+CW-KY-0233,cell_macro,Estill County Macro 01,KY,021065,37.59056,-84.07898,none,1740,0,180,10500,3
+CW-KY-0249,cell_macro,Estill County Macro 02,KY,021065,37.70994,-84.0782,generator_portable,1575,0,110,11400,2
+CW-KY-0275,broadcast_tx,Fayette County TV Transmitter 01,KY,021067,38.02017,-84.61377,generator_fixed,700,0,1200,,4
+CW-KY-0279,cell_macro,Fayette County Macro 01,KY,021067,37.9836,-84.34757,generator_fixed,725,0,200,14700,2
+CW-KY-0285,cell_macro,Fleming County Macro 01,KY,021069,38.47013,-83.72154,generator_fixed,1960,0,290,11500,4
+CW-KY-0287,cell_macro,Floyd County Macro 01,KY,021071,37.6542,-82.91294,battery_4h,1470,0,180,4700,3
+CW-KY-0291,cell_small,Floyd County Small Cell 01,KY,021071,37.54992,-82.73102,battery_4h,1635,0,60,500,1
+CW-KY-0302,cell_small,Grant County Small Cell 01,KY,021081,38.60866,-84.58357,battery_4h,830,0,40,1400,1
+CW-KY-0311,cell_macro,Graves County Macro 01,KY,021083,36.57334,-88.51772,battery_4h,605,0,310,2100,2
+CW-KY-0316,cell_macro,Grayson County Macro 01,KY,021085,37.52872,-86.29369,generator_fixed,655,0,270,11500,2
+CW-KY-0318,cell_macro,Green County Macro 01,KY,021087,37.2293,-85.42323,generator_portable,695,1,270,9100,3
+CW-KY-0339,cell_macro,Henry County Macro 01,KY,021103,38.36803,-85.22961,battery_4h,800,1,250,11500,3
+CW-KY-0343,broadcast_tx,Jefferson County TV Transmitter 01,KY,021111,38.09945,-85.50063,generator_fixed,670,1,1110,,4
+CW-KY-0350,cell_macro,Jefferson County Macro 01,KY,021111,38.32576,-85.63189,generator_portable,610,0,150,22000,2
+CW-KY-0393,cell_macro,Jefferson County Macro 02,KY,021111,38.27137,-85.62388,generator_portable,530,0,120,20800,3
+CW-KY-0428,cell_macro,Jefferson County Macro 03,KY,021111,38.10903,-85.85748,generator_fixed,810,0,130,9400,2
+CW-KY-0430,cell_small,Jefferson County Small Cell 01,KY,021111,38.15799,-85.49214,none,890,0,35,450,1
+CW-KY-0433,data_center,Jefferson County Data Center 01,KY,021111,38.27346,-85.80601,generator_fixed,615,0,,398000,4
+CW-KY-0462,cell_macro,Johnson County Macro 01,KY,021115,37.79209,-82.72509,generator_portable,1620,0,320,11700,2
+CW-KY-0483,cell_macro,Kenton County Macro 01,KY,021117,39.06531,-84.54127,battery_4h,610,0,150,23300,2
+CW-KY-0510,cell_macro,Kenton County Macro 02,KY,021117,39.06881,-84.54124,generator_fixed,600,0,140,7900,1
+CW-KY-0518,cell_macro,Kenton County Macro 03,KY,021117,38.85393,-84.4698,battery_4h,635,0,160,17500,2
+CW-KY-0519,cell_macro,Kenton County Macro 04,KY,021117,38.98706,-84.54352,generator_fixed,680,1,300,17100,2
+CW-KY-0523,cell_small,Kenton County Small Cell 01,KY,021117,38.97547,-84.54409,none,725,0,45,3350,1
+CW-KY-0533,cell_small,Kenton County Small Cell 02,KY,021117,39.04063,-84.5747,none,690,0,40,950,1
+CW-KY-0537,cell_macro,Knott County Macro 01,KY,021119,37.39817,-82.95162,none,1010,0,250,9600,2
+CW-KY-0540,cell_macro,Knox County Macro 01,KY,021121,36.91319,-83.75531,generator_portable,1210,0,170,8800,3
+CW-KY-0561,cell_macro,Knox County Macro 02,KY,021121,36.85083,-83.69745,generator_fixed,1315,0,100,10500,3
+CW-KY-0572,cell_macro,Laurel County Macro 01,KY,021125,37.26588,-84.17917,generator_fixed,1585,0,200,9000,2
+CW-KY-0579,cell_macro,Laurel County Macro 02,KY,021125,37.07861,-83.90105,generator_fixed,1520,0,230,10100,4
+CW-KY-0591,cell_macro,Lawrence County Macro 01,KY,021127,37.93432,-82.61161,generator_portable,1185,0,140,9500,1
+CW-KY-0594,cell_macro,Lawrence County Macro 02,KY,021127,37.9818,-82.99246,none,1405,0,110,2500,4
+CW-KY-0598,cell_macro,Lewis County Macro 01,KY,021135,38.59431,-83.63242,generator_fixed,965,0,290,4400,1
+CW-KY-0600,cell_macro,Lincoln County Macro 01,KY,021137,37.47326,-84.48614,battery_4h,790,0,240,8100,2
+CW-KY-0603,cell_macro,Livingston County Macro 01,KY,021139,37.18851,-88.32611,battery_4h,855,0,220,8800,3
+CW-KY-0620,cell_macro,McCracken County Macro 01,KY,021145,37.13922,-88.7715,generator_fixed,790,1,220,9200,3
+CW-KY-0635,cell_macro,McCreary County Macro 01,KY,021147,36.82491,-84.35484,generator_fixed,535,1,210,6000,3
+CW-KY-0652,cell_macro,Magoffin County Macro 01,KY,021153,37.69299,-83.08554,battery_4h,1965,0,280,3300,3
+CW-KY-0659,cell_small,Metcalfe County Small Cell 01,KY,021169,37.10891,-85.62718,battery_4h,655,0,40,3050,1
+CW-KY-0669,cell_macro,Monroe County Macro 01,KY,021171,36.69155,-85.6532,battery_4h,790,0,190,7300,2
+CW-KY-0676,cell_small,Nelson County Small Cell 01,KY,021179,37.83574,-85.43784,battery_4h,685,0,40,1700,1
+CW-KY-0679,cell_macro,Ohio County Macro 01,KY,021183,37.67042,-86.71264,generator_fixed,610,1,280,8900,2
+CW-KY-0684,cell_macro,Oldham County Macro 01,KY,021185,38.46249,-85.48747,generator_portable,730,0,310,2100,3
+CW-KY-0685,cell_macro,Owen County Macro 01,KY,021187,38.41535,-84.78093,battery_4h,795,0,270,11700,2
+CW-KY-0692,cell_macro,Pendleton County Macro 01,KY,021191,38.70372,-84.37823,battery_4h,770,0,100,6700,2
+CW-KY-0711,cell_macro,Pulaski County Macro 01,KY,021199,37.02375,-84.3927,generator_portable,615,1,240,2800,2
+CW-KY-0750,cell_macro,Pulaski County Macro 02,KY,021199,37.1122,-84.59356,none,575,0,310,3900,1
+CW-KY-0762,cell_small,Pulaski County Small Cell 01,KY,021199,37.17911,-84.4387,none,550,1,45,3050,1
+CW-KY-0766,cell_macro,Rowan County Macro 01,KY,021205,38.20678,-83.43339,generator_portable,2080,0,160,9200,2
+CW-KY-0772,cell_macro,Shelby County Macro 01,KY,021211,38.23339,-85.25172,battery_4h,795,1,140,4200,2
+CW-KY-0784,cell_macro,Shelby County Macro 02,KY,021211,38.30534,-85.28126,battery_4h,725,0,290,2200,3
+CW-KY-0789,cell_small,Shelby County Small Cell 01,KY,021211,38.07982,-85.16854,battery_4h,690,0,30,2200,1
+CW-KY-0792,cell_macro,Simpson County Macro 01,KY,021213,36.79464,-86.41126,generator_fixed,760,0,270,10900,2
+CW-KY-0799,cell_macro,Todd County Macro 01,KY,021219,36.92243,-87.25552,battery_4h,870,1,310,9000,2
+CW-KY-0804,cell_macro,Trigg County Macro 01,KY,021221,36.93897,-87.70983,battery_4h,600,0,210,9600,3
+CW-KY-0812,cell_macro,Trigg County Macro 02,KY,021221,36.87113,-88.08433,battery_4h,815,0,240,8300,3
+CW-KY-0836,cell_macro,Trimble County Macro 01,KY,021223,38.68409,-85.42857,battery_4h,675,1,260,5700,1
+CW-KY-0848,broadcast_tx,Warren County TV Transmitter 01,KY,021227,37.16704,-86.536,generator_fixed,530,0,900,,4
+CW-KY-0853,cell_macro,Warren County Macro 01,KY,021227,36.83258,-86.42423,generator_fixed,440,0,290,9500,2
+CW-KY-0874,cell_macro,Warren County Macro 02,KY,021227,36.86847,-86.38822,battery_4h,645,0,260,11600,3
+CW-KY-0881,cell_macro,Warren County Macro 03,KY,021227,36.97685,-86.22453,battery_4h,480,1,300,20900,2
+CW-KY-0928,cell_small,Warren County Small Cell 01,KY,021227,36.98181,-86.42836,battery_4h,560,1,35,3450,2
+CW-KY-0946,cell_small,Warren County Small Cell 02,KY,021227,36.86649,-86.30402,none,625,0,60,3050,2
+CW-KY-0955,cell_small,Warren County Small Cell 03,KY,021227,36.99621,-86.3398,none,755,0,35,1850,2
+CW-KY-0968,cell_macro,Washington County Macro 01,KY,021229,37.84558,-85.01405,generator_fixed,590,0,240,4800,3
+CW-KY-0976,cell_macro,Washington County Macro 02,KY,021229,37.79448,-85.16963,battery_4h,465,0,110,4600,3
+CW-KY-0977,cell_small,Washington County Small Cell 01,KY,021229,37.77658,-85.10812,none,570,0,30,900,2
+CW-KY-0979,cell_macro,Webster County Macro 01,KY,021233,37.43843,-87.73112,generator_portable,580,0,300,8100,2
+CW-OH-0004,cell_macro,Adams County Macro 01,OH,039001,38.86094,-83.47546,battery_4h,885,0,130,10400,2
+CW-OH-0017,broadcast_tx,Allen County TV Transmitter 01,OH,039003,40.81118,-84.24827,generator_fixed,1155,0,1010,,4
+CW-OH-0019,cell_macro,Allen County Macro 01,OH,039003,40.76262,-83.93356,none,810,0,240,9100,2
+CW-OH-0024,cell_macro,Ashland County Macro 01,OH,039005,40.82076,-82.15858,generator_fixed,685,0,250,5700,2
+CW-OH-0025,cell_macro,Ashtabula County Macro 01,OH,039007,41.67294,-80.69062,battery_4h,865,0,290,8700,3
+CW-OH-0026,cell_macro,Athens County Macro 01,OH,039009,39.29483,-81.84519,generator_portable,1100,0,100,2000,3
+CW-OH-0032,cell_small,Athens County Small Cell 01,OH,039009,39.42332,-82.23612,none,795,0,25,2000,1
+CW-OH-0039,cell_macro,Belmont County Macro 01,OH,039013,39.87244,-80.95573,generator_fixed,1050,0,130,10400,2
+CW-OH-0040,cell_macro,Butler County Macro 01,OH,039017,39.37538,-84.41838,generator_fixed,825,0,110,16700,2
+CW-OH-0049,cell_macro,Butler County Macro 02,OH,039017,39.53657,-84.4293,battery_4h,830,0,130,18500,1
+CW-OH-0060,cell_macro,Butler County Macro 03,OH,039017,39.35963,-84.70215,battery_4h,785,1,260,7000,3
+CW-OH-0064,cell_small,Butler County Small Cell 01,OH,039017,39.46362,-84.37984,none,1015,0,45,750,2
+CW-OH-0070,cell_small,Butler County Small Cell 02,OH,039017,39.49093,-84.48091,battery_4h,960,0,25,650,1
+CW-OH-0086,cell_small,Butler County Small Cell 03,OH,039017,39.38776,-84.54714,none,895,0,45,2350,1
+CW-OH-0099,cell_small,Butler County Small Cell 04,OH,039017,39.50508,-84.35404,battery_4h,870,0,60,1800,2
+CW-OH-0107,cell_macro,Clark County Macro 01,OH,039023,39.84964,-83.9334,none,805,0,120,4500,3
+CW-OH-0112,cell_macro,Clermont County Macro 01,OH,039025,39.01161,-84.18419,generator_portable,725,0,250,9900,2
+CW-OH-0120,cell_small,Clermont County Small Cell 01,OH,039025,39.20108,-84.27468,battery_4h,640,0,40,1100,1
+CW-OH-0121,cell_macro,Columbiana County Macro 01,OH,039029,40.85823,-80.78344,generator_portable,745,0,150,6300,1
+CW-OH-0126,cell_macro,Columbiana County Macro 02,OH,039029,40.86328,-80.87402,generator_portable,940,0,130,11600,3
+CW-OH-0139,cell_macro,Coshocton County Macro 01,OH,039031,40.38275,-81.99766,battery_4h,715,0,260,10500,3
+CW-OH-0151,cell_macro,Crawford County Macro 01,OH,039033,40.76341,-82.95555,battery_4h,820,0,270,4900,3
+CW-OH-0157,cell_macro,Crawford County Macro 02,OH,039033,40.96535,-82.87295,battery_4h,675,0,270,10000,3
+CW-OH-0160,cell_macro,Crawford County Macro 03,OH,039033,40.99097,-82.83616,battery_4h,1030,0,260,3900,2
+CW-OH-0166,broadcast_tx,Cuyahoga County TV Transmitter 01,OH,039035,41.47518,-81.65212,generator_fixed,810,0,1390,,4
+CW-OH-0169,cell_macro,Cuyahoga County Macro 01,OH,039035,41.47462,-81.80196,battery_4h,605,1,150,18800,2
+CW-OH-0172,cell_macro,Cuyahoga County Macro 02,OH,039035,41.36162,-81.71571,battery_4h,1150,0,220,22900,2
+CW-OH-0181,cell_macro,Cuyahoga County Macro 03,OH,039035,41.42377,-81.43656,generator_portable,955,0,220,18800,1
+CW-OH-0187,cell_macro,Cuyahoga County Macro 04,OH,039035,41.45799,-81.9629,battery_4h,625,0,250,18800,4
+CW-OH-0191,cell_macro,Cuyahoga County Macro 05,OH,039035,41.32515,-81.86215,battery_4h,1030,0,140,17200,4
+CW-OH-0199,cell_macro,Cuyahoga County Macro 06,OH,039035,41.39582,-81.8,generator_portable,780,0,180,7500,2
+CW-OH-0202,cell_small,Cuyahoga County Small Cell 01,OH,039035,41.40249,-81.91418,battery_4h,830,1,40,2450,1
+CW-OH-0204,cell_small,Cuyahoga County Small Cell 02,OH,039035,41.41718,-81.86003,none,815,0,35,700,1
+CW-OH-0221,cell_small,Cuyahoga County Small Cell 03,OH,039035,41.33718,-81.80557,battery_4h,950,0,25,2550,2
+CW-OH-0222,cell_small,Cuyahoga County Small Cell 04,OH,039035,41.35554,-81.50693,none,875,0,45,1500,2
+CW-OH-0234,cell_small,Cuyahoga County Small Cell 05,OH,039035,41.46747,-81.90214,none,800,0,30,2500,1
+CW-OH-0235,cell_small,Cuyahoga County Small Cell 06,OH,039035,41.40113,-81.78969,battery_4h,1080,0,25,1200,2
+CW-OH-0238,cell_macro,Defiance County Macro 01,OH,039039,41.3474,-84.51839,generator_portable,995,1,180,2100,2
+CW-OH-0242,cell_macro,Delaware County Macro 01,OH,039041,40.31975,-82.76825,battery_4h,855,0,280,15800,3
+CW-OH-0256,cell_macro,Delaware County Macro 02,OH,039041,40.2329,-82.97935,battery_4h,790,0,310,24300,2
+CW-OH-0272,cell_macro,Delaware County Macro 03,OH,039041,40.20051,-83.13587,battery_4h,735,0,320,13900,2
+CW-OH-0273,cell_macro,Delaware County Macro 04,OH,039041,40.34817,-82.89673,generator_portable,955,0,130,16400,2
+CW-OH-0280,cell_macro,Delaware County Macro 05,OH,039041,40.30392,-82.88076,generator_portable,720,0,190,8100,2
+CW-OH-0287,cell_macro,Delaware County Macro 06,OH,039041,40.21314,-82.93942,generator_fixed,940,0,230,15600,2
+CW-OH-0288,cell_macro,Delaware County Macro 07,OH,039041,40.21276,-83.133,generator_fixed,960,0,120,12300,2
+CW-OH-0289,cell_macro,Delaware County Macro 08,OH,039041,40.14582,-83.03673,generator_fixed,940,0,300,12700,3
+CW-OH-0293,cell_small,Delaware County Small Cell 01,OH,039041,40.29666,-82.9565,none,695,0,50,3000,1
+CW-OH-0301,cell_macro,Erie County Macro 01,OH,039043,41.40267,-82.83363,generator_fixed,1045,0,230,2800,3
+CW-OH-0311,cell_macro,Fairfield County Macro 01,OH,039045,39.57915,-82.79306,generator_portable,810,0,270,8900,2
+CW-OH-0315,cell_macro,Fairfield County Macro 02,OH,039045,39.78148,-82.69888,battery_4h,570,0,270,8900,1
+CW-OH-0317,cell_small,Fairfield County Small Cell 01,OH,039045,39.90121,-82.76452,none,835,0,50,2200,2
+CW-OH-0319,broadcast_tx,Franklin County TV Transmitter 01,OH,039049,40.09128,-82.93614,generator_fixed,1135,0,930,,4
+CW-OH-0320,cell_macro,Franklin County Macro 01,OH,039049,39.85745,-83.21262,generator_fixed,850,0,160,6100,2
+CW-OH-0321,cell_macro,Franklin County Macro 02,OH,039049,39.9397,-83.05695,none,975,0,230,21300,3
+CW-OH-0324,cell_macro,Franklin County Macro 03,OH,039049,39.93686,-83.07397,battery_4h,760,0,180,10900,4
+CW-OH-0334,cell_macro,Franklin County Macro 04,OH,039049,39.92542,-82.87981,none,645,0,240,23300,4
+CW-OH-0335,data_center,Franklin County Data Center 01,OH,039049,39.88143,-83.05644,generator_fixed,1025,0,,134000,4
+CW-OH-0340,cell_macro,Geauga County Macro 01,OH,039055,41.51737,-81.36679,battery_4h,800,0,160,4800,2
+CW-OH-0344,cell_macro,Geauga County Macro 02,OH,039055,41.55389,-81.19339,generator_fixed,1050,0,150,1700,2
+CW-OH-0349,cell_small,Geauga County Small Cell 01,OH,039055,41.58441,-81.25402,none,1015,0,55,2800,1
+CW-OH-0354,cell_macro,Greene County Macro 01,OH,039057,39.63793,-83.72826,battery_4h,750,0,110,7100,1
+CW-OH-0363,cell_small,Greene County Small Cell 01,OH,039057,39.70357,-83.70779,battery_4h,700,0,50,2600,1
+CW-OH-0380,cell_macro,Guernsey County Macro 01,OH,039059,40.04992,-81.3596,generator_portable,915,0,180,2900,2
+CW-OH-0383,cell_macro,Guernsey County Macro 02,OH,039059,40.14148,-81.32673,generator_fixed,695,0,300,11800,3
+CW-OH-0387,broadcast_tx,Hamilton County TV Transmitter 01,OH,039061,39.22357,-84.43995,generator_fixed,805,1,1110,,4
+CW-OH-0390,cell_macro,Hamilton County Macro 01,OH,039061,39.23732,-84.62514,generator_fixed,935,1,160,22900,3
+CW-OH-0397,cell_macro,Hamilton County Macro 02,OH,039061,39.21852,-84.32537,battery_4h,780,0,220,25200,2
+CW-OH-0400,cell_macro,Hamilton County Macro 03,OH,039061,39.1188,-84.67662,battery_4h,715,0,220,16500,2
+CW-OH-0423,cell_macro,Hamilton County Macro 04,OH,039061,39.14983,-84.6201,battery_4h,1040,0,130,23700,2
+CW-OH-0427,cell_macro,Hamilton County Macro 05,OH,039061,39.28112,-84.38254,battery_4h,855,0,310,12900,3
+CW-OH-0428,cell_macro,Hamilton County Macro 06,OH,039061,39.13163,-84.65507,battery_4h,1000,1,280,6000,3
+CW-OH-0437,cell_macro,Hamilton County Macro 07,OH,039061,39.14178,-84.43065,none,885,0,100,19300,3
+CW-OH-0445,cell_small,Hamilton County Small Cell 01,OH,039061,39.27581,-84.42373,battery_4h,860,1,25,350,1
+CW-OH-0458,cell_small,Hamilton County Small Cell 02,OH,039061,39.12909,-84.65645,battery_4h,1060,0,60,900,1
+CW-OH-0459,cell_small,Hamilton County Small Cell 03,OH,039061,39.1266,-84.58557,battery_4h,645,0,30,2900,1
+CW-OH-0461,cell_small,Hamilton County Small Cell 04,OH,039061,39.12199,-84.50187,battery_4h,935,0,45,300,1
+CW-OH-0462,cell_small,Hancock County Small Cell 01,OH,039063,41.09253,-83.73333,battery_4h,900,0,50,500,1
+CW-OH-0466,cell_macro,Harrison County Macro 01,OH,039067,40.25714,-81.24126,generator_fixed,975,0,130,7400,4
+CW-OH-0471,cell_macro,Holmes County Macro 01,OH,039075,40.55795,-81.97548,none,700,0,220,11500,2
+CW-OH-0474,cell_small,Holmes County Small Cell 01,OH,039075,40.54904,-81.74189,none,1025,0,55,1500,1
+CW-OH-0490,cell_macro,Jackson County Macro 01,OH,039079,38.97185,-82.64867,battery_4h,730,0,230,2600,2
+CW-OH-0493,cell_macro,Knox County Macro 01,OH,039083,40.34884,-82.38741,generator_portable,1165,0,110,3300,4
+CW-OH-0494,cell_macro,Licking County Macro 01,OH,039089,40.08275,-82.4528,battery_4h,1060,0,100,16800,4
+CW-OH-0498,cell_macro,Licking County Macro 02,OH,039089,40.26077,-82.66327,generator_portable,920,0,250,8400,4
+CW-OH-0508,cell_macro,Licking County Macro 03,OH,039089,39.96947,-82.55772,generator_fixed,830,0,220,24300,3
+CW-OH-0509,cell_small,Licking County Small Cell 01,OH,039089,40.14413,-82.72908,battery_4h,920,0,35,700,1
+CW-OH-0513,data_center,Licking County Data Center 01,OH,039089,39.99832,-82.29357,generator_fixed,850,0,,385000,4
+CW-OH-0516,cell_macro,Logan County Macro 01,OH,039091,40.365,-83.95614,battery_4h,805,0,280,9600,2
+CW-OH-0523,cell_macro,Lorain County Macro 01,OH,039093,41.40623,-82.2529,none,950,0,180,25400,2
+CW-OH-0524,cell_macro,Lorain County Macro 02,OH,039093,41.41514,-82.30455,battery_4h,705,0,100,23500,4
+CW-OH-0528,cell_small,Lorain County Small Cell 01,OH,039093,41.07636,-82.25486,battery_4h,895,0,40,3450,2
+CW-OH-0529,cell_small,Lorain County Small Cell 02,OH,039093,41.43149,-82.01705,none,950,0,25,2450,1
+CW-OH-0539,cell_small,Lorain County Small Cell 03,OH,039093,41.27735,-82.25268,none,965,0,40,750,2
+CW-OH-0546,cell_small,Lorain County Small Cell 04,OH,039093,41.35223,-82.30767,none,825,0,50,2050,2
+CW-OH-0548,cell_small,Lorain County Small Cell 05,OH,039093,41.26697,-82.0058,battery_4h,825,0,45,1100,1
+CW-OH-0549,broadcast_tx,Lucas County TV Transmitter 01,OH,039095,41.52851,-83.8437,generator_fixed,1225,0,670,,4
+CW-OH-0552,cell_macro,Lucas County Macro 01,OH,039095,41.65358,-83.60744,battery_4h,845,1,140,13300,3
+CW-OH-0560,cell_macro,Lucas County Macro 02,OH,039095,41.50461,-83.78986,battery_4h,775,0,130,18100,2
+CW-OH-0570,cell_macro,Lucas County Macro 03,OH,039095,41.67042,-83.66678,battery_4h,640,1,300,25600,2
+CW-OH-0573,cell_small,Lucas County Small Cell 01,OH,039095,41.57293,-83.8578,battery_4h,820,0,40,3450,2
+CW-OH-0578,cell_small,Lucas County Small Cell 02,OH,039095,41.50959,-83.85729,none,900,0,55,2550,2
+CW-OH-0592,cell_macro,Madison County Macro 01,OH,039097,40.02264,-83.43065,generator_fixed,875,0,160,7300,2
+CW-OH-0595,cell_macro,Madison County Macro 02,OH,039097,40.03453,-83.31339,generator_portable,670,0,210,11600,2
+CW-OH-0601,broadcast_tx,Mahoning County TV Transmitter 01,OH,039099,40.98564,-80.93016,generator_fixed,740,0,1340,,4
+CW-OH-0603,cell_macro,Mahoning County Macro 01,OH,039099,40.96306,-80.75778,generator_fixed,1155,0,280,24500,3
+CW-OH-0606,cell_macro,Mahoning County Macro 02,OH,039099,41.1093,-80.85095,battery_4h,810,0,130,19800,4
+CW-OH-0609,cell_macro,Mahoning County Macro 03,OH,039099,40.97835,-80.53737,battery_4h,725,0,120,14600,2
+CW-OH-0614,cell_macro,Mahoning County Macro 04,OH,039099,41.06946,-80.92365,battery_4h,615,0,220,22000,3
+CW-OH-0619,cell_macro,Mahoning County Macro 05,OH,039099,40.93251,-80.5315,battery_4h,960,0,220,23600,2
+CW-OH-0621,cell_macro,Mahoning County Macro 06,OH,039099,40.9132,-80.84991,none,1085,0,300,17000,3
+CW-OH-0626,cell_macro,Mahoning County Macro 07,OH,039099,41.00057,-80.66754,generator_fixed,855,0,100,25000,2
+CW-OH-0630,cell_macro,Mahoning County Macro 08,OH,039099,40.95055,-80.90059,generator_fixed,850,0,140,15600,3
+CW-OH-0632,cell_small,Mahoning County Small Cell 01,OH,039099,41.06499,-80.96664,battery_4h,670,0,40,600,2
+CW-OH-0636,cell_small,Mahoning County Small Cell 02,OH,039099,40.91054,-80.62692,battery_4h,815,0,30,1050,2
+CW-OH-0637,cell_small,Mahoning County Small Cell 03,OH,039099,41.07309,-80.96148,battery_4h,745,1,55,1400,1
+CW-OH-0638,cell_macro,Medina County Macro 01,OH,039103,41.00484,-81.96122,generator_fixed,1085,0,150,10600,2
+CW-OH-0654,cell_macro,Medina County Macro 02,OH,039103,41.01934,-82.1518,generator_portable,655,0,170,3300,3
+CW-OH-0659,cell_macro,Mercer County Macro 01,OH,039107,40.54328,-84.73882,generator_fixed,750,0,260,7500,1
+CW-OH-0663,cell_small,Miami County Small Cell 01,OH,039109,40.05008,-84.27117,battery_4h,810,0,30,1450,1
+CW-OH-0678,cell_macro,Monroe County Macro 01,OH,039111,39.84447,-81.17574,battery_4h,850,0,150,2400,2
+CW-OH-0680,cell_macro,Monroe County Macro 02,OH,039111,39.80902,-81.18569,battery_4h,825,0,120,5300,2
+CW-OH-0684,cell_macro,Monroe County Macro 03,OH,039111,39.84286,-80.82244,battery_4h,875,0,160,7900,3
+CW-OH-0685,broadcast_tx,Montgomery County TV Transmitter 01,OH,039113,39.81629,-84.29811,generator_fixed,870,0,600,,4
+CW-OH-0690,cell_macro,Montgomery County Macro 01,OH,039113,39.83091,-84.25083,generator_fixed,765,0,270,10300,2
+CW-OH-0708,cell_macro,Montgomery County Macro 02,OH,039113,39.9109,-84.29454,generator_fixed,690,0,320,20600,4
+CW-OH-0722,cell_macro,Montgomery County Macro 03,OH,039113,39.69986,-84.29615,battery_4h,1030,0,290,16000,2
+CW-OH-0724,cell_macro,Montgomery County Macro 04,OH,039113,39.81404,-84.33341,generator_portable,780,0,260,24900,2
+CW-OH-0734,cell_macro,Montgomery County Macro 05,OH,039113,39.85946,-84.46406,battery_4h,875,0,150,25200,3
+CW-OH-0750,cell_small,Montgomery County Small Cell 01,OH,039113,39.62353,-84.27674,none,735,0,50,3300,2
+CW-OH-0760,cell_small,Montgomery County Small Cell 02,OH,039113,39.85865,-84.32909,none,1075,0,60,1700,2
+CW-OH-0764,cell_small,Montgomery County Small Cell 03,OH,039113,39.70213,-84.19785,none,670,1,40,3200,2
+CW-OH-0768,cell_macro,Morrow County Macro 01,OH,039117,40.65221,-82.67445,battery_4h,1065,0,120,6000,3
+CW-OH-0778,broadcast_tx,Muskingum County TV Transmitter 01,OH,039119,39.91008,-81.9322,generator_fixed,840,1,1440,,4
+CW-OH-0780,cell_macro,Muskingum County Macro 01,OH,039119,39.98194,-81.83967,generator_fixed,855,0,120,7700,2
+CW-OH-0783,cell_macro,Noble County Macro 01,OH,039121,39.76957,-81.3823,generator_portable,810,0,100,5100,3
+CW-OH-0786,cell_macro,Ottawa County Macro 01,OH,039123,41.57739,-83.26824,battery_4h,850,0,210,8000,3
+CW-OH-0793,cell_macro,Paulding County Macro 01,OH,039125,41.13956,-84.72178,generator_portable,825,1,110,2600,2
+CW-OH-0797,cell_small,Paulding County Small Cell 01,OH,039125,41.19387,-84.65087,none,970,0,25,1550,2
+CW-OH-0814,cell_macro,Perry County Macro 01,OH,039127,39.75551,-82.34829,generator_fixed,960,0,260,6200,2
+CW-OH-0818,cell_small,Portage County Small Cell 01,OH,039133,41.30198,-81.31207,none,820,0,55,2550,1
+CW-OH-0821,cell_macro,Preble County Macro 01,OH,039135,39.72857,-84.56753,battery_4h,795,0,260,3600,2
+CW-OH-0827,cell_macro,Putnam County Macro 01,OH,039137,40.98989,-84.17427,battery_4h,710,0,240,3100,3
+CW-OH-0828,cell_macro,Putnam County Macro 02,OH,039137,41.14742,-83.93117,battery_4h,750,0,170,11800,2
+CW-OH-0837,cell_small,Putnam County Small Cell 01,OH,039137,41.13615,-84.10512,battery_4h,970,0,25,2700,2
+CW-OH-0838,cell_macro,Ross County Macro 01,OH,039141,39.20735,-82.80588,generator_fixed,875,0,150,2300,2
+CW-OH-0842,cell_macro,Scioto County Macro 01,OH,039145,38.72377,-83.23324,battery_4h,1090,0,130,9000,3
+CW-OH-0846,cell_macro,Seneca County Macro 01,OH,039147,41.09,-83.10924,battery_4h,690,0,120,10100,4
+CW-OH-0850,cell_macro,Seneca County Macro 02,OH,039147,41.22414,-83.1075,generator_fixed,665,0,150,11100,2
+CW-OH-0858,cell_macro,Shelby County Macro 01,OH,039149,40.35904,-84.3097,generator_fixed,820,0,200,2400,3
+CW-OH-0861,cell_macro,Stark County Macro 01,OH,039151,40.72857,-81.55728,battery_4h,795,1,170,9000,3
+CW-OH-0865,cell_macro,Stark County Macro 02,OH,039151,40.88899,-81.44759,generator_portable,1125,0,310,7200,2
+CW-OH-0870,cell_macro,Stark County Macro 03,OH,039151,40.92469,-81.34916,battery_4h,800,0,130,15000,3
+CW-OH-0885,cell_small,Stark County Small Cell 01,OH,039151,40.75059,-81.24617,none,765,0,25,2800,2
+CW-OH-0888,cell_macro,Summit County Macro 01,OH,039153,41.06189,-81.67504,battery_4h,765,0,150,14400,3
+CW-OH-0895,cell_macro,Summit County Macro 02,OH,039153,41.26874,-81.62516,battery_4h,805,0,180,16900,3
+CW-OH-0899,cell_small,Summit County Small Cell 01,OH,039153,41.139,-81.62497,battery_4h,845,0,40,2950,1
+CW-OH-0911,cell_macro,Trumbull County Macro 01,OH,039155,41.47161,-80.66799,battery_4h,780,0,300,9500,1
+CW-OH-0917,cell_macro,Trumbull County Macro 02,OH,039155,41.17256,-80.74454,generator_portable,1075,0,260,1600,2
+CW-OH-0929,cell_small,Tuscarawas County Small Cell 01,OH,039157,40.35062,-81.41139,battery_4h,890,0,60,2950,1
+CW-OH-0938,cell_macro,Vinton County Macro 01,OH,039163,39.31793,-82.56131,battery_4h,675,0,310,8800,3
+CW-OH-0939,cell_macro,Warren County Macro 01,OH,039165,39.31309,-84.12588,generator_portable,955,0,310,9200,2
+CW-OH-0941,cell_macro,Warren County Macro 02,OH,039165,39.52819,-84.28876,battery_4h,1015,0,290,23300,1
+CW-OH-0958,cell_small,Warren County Small Cell 01,OH,039165,39.32969,-84.23406,none,990,0,55,2200,1
+CW-OH-0962,cell_small,Warren County Small Cell 02,OH,039165,39.499,-84.25813,battery_4h,950,1,45,3000,1
+CW-OH-0969,cell_small,Warren County Small Cell 03,OH,039165,39.29976,-84.15052,none,770,0,50,3150,1
+CW-OH-0972,cell_macro,Washington County Macro 01,OH,039167,39.46183,-81.78998,battery_4h,1065,0,170,8300,3
+CW-OH-0974,cell_macro,Washington County Macro 02,OH,039167,39.43649,-81.19662,battery_4h,920,1,210,8300,4
+CW-OH-0977,cell_small,Wayne County Small Cell 01,OH,039169,40.80213,-81.72672,none,1040,0,30,550,1
+CW-OH-0987,cell_macro,Wyandot County Macro 01,OH,039175,40.89493,-83.38995,generator_fixed,775,0,280,3600,2
+CW-OH-0995,cell_small,Wyandot County Small Cell 01,OH,039175,40.83835,-83.26891,battery_4h,780,0,45,1500,2
+CW-PA-0025,cell_macro,Adams County Macro 01,PA,042001,39.79826,-77.10386,none,1165,0,120,7200,2
+CW-PA-0037,broadcast_tx,Allegheny County TV Transmitter 01,PA,042003,40.42788,-79.72477,battery_4h,1300,0,1380,,4
+CW-PA-0047,cell_macro,Allegheny County Macro 01,PA,042003,40.4904,-79.93646,battery_4h,2145,0,320,7900,2
+CW-PA-0056,cell_macro,Allegheny County Macro 02,PA,042003,40.34484,-80.18856,battery_4h,1370,1,100,13400,3
+CW-PA-0071,cell_macro,Allegheny County Macro 03,PA,042003,40.59587,-79.82251,generator_fixed,1690,0,100,22900,3
+CW-PA-0072,cell_small,Allegheny County Small Cell 01,PA,042003,40.41144,-79.90488,battery_4h,1420,0,60,1500,1
+CW-PA-0112,data_center,Allegheny County Data Center 01,PA,042003,40.60339,-79.91782,generator_fixed,1345,0,,216000,4
+CW-PA-0113,cell_macro,Armstrong County Macro 01,PA,042005,40.76201,-79.30201,generator_fixed,1365,0,160,11400,1
+CW-PA-0140,cell_macro,Armstrong County Macro 02,PA,042005,40.67573,-79.47777,none,1325,0,320,9900,2
+CW-PA-0141,cell_macro,Beaver County Macro 01,PA,042007,40.57773,-80.4192,generator_fixed,1100,0,140,8600,2
+CW-PA-0153,cell_macro,Butler County Macro 01,PA,042019,40.97013,-79.77995,generator_portable,1530,0,160,7500,3
+CW-PA-0157,cell_macro,Butler County Macro 02,PA,042019,40.82429,-80.11766,battery_4h,1430,0,240,15900,3
+CW-PA-0160,cell_macro,Butler County Macro 03,PA,042019,40.74948,-79.84137,battery_4h,1730,0,240,25500,4
+CW-PA-0182,cell_macro,Butler County Macro 04,PA,042019,41.09117,-80.06752,generator_portable,1285,0,170,25900,3
+CW-PA-0189,cell_small,Butler County Small Cell 01,PA,042019,41.10968,-79.77992,none,1535,0,60,3350,2
+CW-PA-0229,cell_small,Butler County Small Cell 02,PA,042019,40.96428,-80.00115,battery_4h,1610,0,50,2150,2
+CW-PA-0290,cell_macro,Columbia County Macro 01,PA,042037,41.19164,-76.50813,battery_4h,350,0,320,1500,2
+CW-PA-0322,cell_small,Columbia County Small Cell 01,PA,042037,41.26978,-76.40562,none,710,0,50,2850,1
+CW-PA-0358,cell_macro,Cumberland County Macro 01,PA,042041,40.0288,-77.37301,battery_4h,580,0,280,5400,2
+CW-PA-0361,cell_macro,Delaware County Macro 01,PA,042045,39.92911,-75.31161,generator_portable,1070,0,190,6900,2
+CW-PA-0369,broadcast_tx,Erie County TV Transmitter 01,PA,042049,41.91229,-80.35281,generator_fixed,1015,0,1220,,4
+CW-PA-0399,cell_macro,Erie County Macro 01,PA,042049,41.93649,-80.21159,generator_portable,925,0,310,17700,2
+CW-PA-0400,cell_macro,Erie County Macro 02,PA,042049,42.02421,-79.95521,generator_fixed,1540,0,220,15300,2
+CW-PA-0459,cell_small,Erie County Small Cell 01,PA,042049,42.03434,-80.21599,battery_4h,1690,0,25,2450,2
+CW-PA-0462,cell_small,Erie County Small Cell 02,PA,042049,42.14309,-79.80969,none,1455,0,35,1100,1
+CW-PA-0467,cell_small,Erie County Small Cell 03,PA,042049,41.85548,-79.91993,none,1965,0,50,2750,1
+CW-PA-0484,cell_small,Erie County Small Cell 04,PA,042049,41.91235,-80.4973,none,1590,0,25,2300,2
+CW-PA-0501,cell_macro,Fayette County Macro 01,PA,042051,39.78009,-79.67759,generator_portable,1265,0,290,7200,3
+CW-PA-0505,cell_macro,Greene County Macro 01,PA,042059,39.9433,-80.19085,generator_fixed,1365,0,210,10100,3
+CW-PA-0516,cell_small,Lackawanna County Small Cell 01,PA,042069,41.35531,-75.67363,battery_4h,835,0,50,2650,2
+CW-PA-0522,cell_macro,Lancaster County Macro 01,PA,042071,39.87214,-76.01067,battery_4h,950,0,210,7500,2
+CW-PA-0533,cell_macro,Lehigh County Macro 01,PA,042077,40.69831,-75.75387,battery_4h,655,0,290,10600,2
+CW-PA-0536,cell_small,Luzerne County Small Cell 01,PA,042079,41.02232,-75.92444,none,610,1,30,1650,1
+CW-PA-0538,cell_macro,McKean County Macro 01,PA,042083,41.79511,-78.23991,battery_4h,1515,0,260,5400,3
+CW-PA-0546,cell_macro,McKean County Macro 02,PA,042083,41.85663,-78.51419,battery_4h,1630,0,100,5600,3
+CW-PA-0552,cell_macro,McKean County Macro 03,PA,042083,41.98024,-78.89284,battery_4h,1785,0,160,10500,2
+CW-PA-0564,cell_macro,Mercer County Macro 01,PA,042085,41.2149,-80.02166,battery_4h,1710,0,300,4800,2
+CW-PA-0640,cell_small,Mifflin County Small Cell 01,PA,042087,40.77786,-77.41774,battery_4h,510,0,30,750,2
+CW-PA-0650,cell_macro,Montgomery County Macro 01,PA,042091,40.35963,-75.47085,none,1050,0,120,19300,3
+CW-PA-0680,cell_macro,Montgomery County Macro 02,PA,042091,40.11411,-75.25956,battery_4h,360,0,210,22300,4
+CW-PA-0691,cell_macro,Montgomery County Macro 03,PA,042091,40.35499,-75.51549,generator_fixed,340,0,130,23500,1
+CW-PA-0694,cell_small,Montgomery County Small Cell 01,PA,042091,40.1749,-75.09707,none,310,0,25,2500,1
+CW-PA-0705,cell_small,Montgomery County Small Cell 02,PA,042091,40.1336,-75.25238,none,585,0,35,2900,1
+CW-PA-0709,cell_small,Montgomery County Small Cell 03,PA,042091,40.24475,-75.41212,battery_4h,555,0,45,700,1
+CW-PA-0712,cell_macro,Northampton County Macro 01,PA,042095,40.91351,-75.18717,battery_4h,565,0,320,1500,3
+CW-PA-0726,cell_macro,Northumberland County Macro 01,PA,042097,40.76033,-76.59599,generator_fixed,1235,0,290,8100,3
+CW-PA-0759,cell_small,Philadelphia County Small Cell 01,PA,042101,40.07073,-75.0057,battery_4h,570,0,25,2050,2
+CW-PA-0765,cell_small,Philadelphia County Small Cell 02,PA,042101,40.09785,-75.02771,none,1040,0,55,1550,1
+CW-PA-0766,cell_macro,Pike County Macro 01,PA,042103,41.33061,-74.82112,generator_fixed,475,0,120,3400,3
+CW-PA-0768,cell_macro,Pike County Macro 02,PA,042103,41.35909,-74.97613,battery_4h,1315,0,280,5200,2
+CW-PA-0779,cell_macro,Schuylkill County Macro 01,PA,042107,40.66985,-76.37238,generator_fixed,970,0,320,3300,3
+CW-PA-0784,cell_macro,Snyder County Macro 01,PA,042109,40.75985,-76.87167,generator_fixed,960,0,290,6500,3
+CW-PA-0823,cell_macro,Somerset County Macro 01,PA,042111,40.13133,-78.95442,generator_portable,1490,0,130,1800,2
+CW-PA-0834,cell_macro,Tioga County Macro 01,PA,042117,41.69983,-77.25219,battery_4h,1060,0,240,5500,2
+CW-PA-0838,cell_macro,Union County Macro 01,PA,042119,40.9451,-77.16679,none,620,0,110,2500,3
+CW-PA-0844,cell_macro,Venango County Macro 01,PA,042121,41.23851,-79.92738,battery_4h,1440,0,220,9300,1
+CW-PA-0847,cell_macro,Warren County Macro 01,PA,042123,41.77122,-79.40743,generator_fixed,1785,0,190,8400,2
+CW-PA-0865,cell_macro,Warren County Macro 02,PA,042123,41.69171,-79.28432,battery_4h,1195,0,200,8200,3
+CW-PA-0868,cell_macro,Warren County Macro 03,PA,042123,41.77369,-79.59566,generator_portable,1075,0,250,9900,4
+CW-PA-0873,cell_macro,Washington County Macro 01,PA,042125,40.11707,-80.48402,generator_portable,1495,0,220,25500,2
+CW-PA-0874,cell_macro,Washington County Macro 02,PA,042125,40.03236,-80.07781,generator_portable,1335,0,100,21700,3
+CW-PA-0880,cell_small,Washington County Small Cell 01,PA,042125,40.16174,-80.44088,none,1625,0,25,2600,1
+CW-PA-0895,cell_small,Washington County Small Cell 02,PA,042125,40.43505,-80.39753,battery_4h,1310,1,35,1050,1
+CW-PA-0906,cell_small,Washington County Small Cell 03,PA,042125,40.1032,-80.42421,none,1300,0,55,950,2
+CW-PA-0911,cell_small,Washington County Small Cell 04,PA,042125,40.01214,-80.08981,battery_4h,1485,0,40,750,1
+CW-PA-0914,cell_small,Wayne County Small Cell 01,PA,042127,41.69446,-75.08993,none,655,0,35,2700,1
+CW-PA-0943,cell_small,Wayne County Small Cell 02,PA,042127,41.41799,-75.27033,none,575,0,25,900,1
+CW-PA-0948,cell_macro,Westmoreland County Macro 01,PA,042129,40.26591,-79.36456,generator_portable,1825,1,280,9200,1
+CW-PA-0964,cell_macro,Westmoreland County Macro 02,PA,042129,40.45036,-79.68894,battery_4h,1915,0,130,6700,2
+CW-PA-0970,cell_small,Westmoreland County Small Cell 01,PA,042129,40.10944,-79.58767,none,985,0,60,2800,1
+CW-WV-0045,cell_macro,Berkeley County Macro 01,WV,054003,39.48954,-78.13807,battery_4h,2355,0,190,9100,3
+CW-WV-0051,cell_macro,Berkeley County Macro 02,WV,054003,39.40378,-78.07316,battery_4h,1295,0,140,9200,4
+CW-WV-0113,cell_macro,Berkeley County Macro 03,WV,054003,39.49882,-78.10039,generator_portable,1515,0,300,12200,3
+CW-WV-0123,cell_macro,Boone County Macro 01,WV,054005,37.91202,-81.69826,generator_fixed,1075,0,240,7100,3
+CW-WV-0128,broadcast_tx,Cabell County TV Transmitter 01,WV,054011,38.53612,-82.27118,generator_fixed,1975,0,760,,4
+CW-WV-0134,cell_macro,Cabell County Macro 01,WV,054011,38.37838,-82.07374,battery_4h,2280,0,210,17800,2
+CW-WV-0147,cell_macro,Cabell County Macro 02,WV,054011,38.56649,-82.22405,battery_4h,2265,0,260,15100,2
+CW-WV-0159,cell_small,Cabell County Small Cell 01,WV,054011,38.58408,-82.26655,none,1350,0,30,400,2
+CW-WV-0160,cell_small,Cabell County Small Cell 02,WV,054011,38.39513,-82.06476,battery_4h,905,1,50,1450,2
+CW-WV-0163,cell_macro,Doddridge County Macro 01,WV,054017,39.30199,-80.75177,battery_4h,2130,0,110,2700,2
+CW-WV-0177,cell_macro,Doddridge County Macro 02,WV,054017,39.18716,-80.77218,battery_4h,2970,0,180,10400,2
+CW-WV-0185,cell_macro,Fayette County Macro 01,WV,054019,38.0475,-81.31637,battery_4h,1465,0,100,5200,3
+CW-WV-0197,cell_macro,Gilmer County Macro 01,WV,054021,39.07986,-80.74394,generator_fixed,2315,0,160,3100,4
+CW-WV-0225,cell_macro,Grant County Macro 01,WV,054023,39.01493,-79.31202,none,1155,0,100,2400,4
+CW-WV-0234,cell_macro,Grant County Macro 02,WV,054023,39.1723,-79.02877,none,1505,0,120,8600,2
+CW-WV-0236,cell_macro,Grant County Macro 03,WV,054023,38.97348,-79.21235,generator_portable,2180,0,170,10400,2
+CW-WV-0241,cell_small,Grant County Small Cell 01,WV,054023,39.23529,-79.36459,battery_4h,2735,0,25,1750,2
+CW-WV-0257,cell_macro,Greenbrier County Macro 01,WV,054025,37.85733,-80.19906,battery_4h,2410,0,150,10900,3
+CW-WV-0267,cell_macro,Hardy County Macro 01,WV,054031,39.00311,-78.77757,generator_fixed,815,0,290,3200,1
+CW-WV-0292,cell_macro,Jackson County Macro 01,WV,054035,38.79486,-81.82977,battery_4h,2065,0,280,6200,3
+CW-WV-0293,cell_small,Jefferson County Small Cell 01,WV,054037,39.24622,-77.89762,battery_4h,2045,1,55,600,1
+CW-WV-0295,broadcast_tx,Kanawha County TV Transmitter 01,WV,054039,38.39369,-81.33011,generator_fixed,2275,0,1480,,4
+CW-WV-0307,cell_macro,Kanawha County Macro 01,WV,054039,38.4034,-81.3861,battery_4h,3055,0,120,8300,1
+CW-WV-0314,cell_macro,Kanawha County Macro 02,WV,054039,38.28568,-81.51042,battery_4h,815,0,130,9900,3
+CW-WV-0320,cell_macro,Kanawha County Macro 03,WV,054039,38.17482,-81.35503,battery_4h,2900,0,230,17900,3
+CW-WV-0361,cell_macro,Kanawha County Macro 04,WV,054039,38.51642,-81.61903,generator_portable,1535,0,110,25300,2
+CW-WV-0382,cell_macro,Kanawha County Macro 05,WV,054039,38.47104,-81.335,none,730,1,190,24100,3
+CW-WV-0394,cell_small,Kanawha County Small Cell 01,WV,054039,38.4924,-81.56318,none,2145,0,55,2800,1
+CW-WV-0449,cell_small,Kanawha County Small Cell 02,WV,054039,38.40647,-81.52437,battery_4h,2685,0,50,1600,1
+CW-WV-0451,cell_small,Kanawha County Small Cell 03,WV,054039,38.28073,-81.78244,none,1415,0,55,550,2
+CW-WV-0454,cell_small,Lewis County Small Cell 01,WV,054041,38.91988,-80.57971,battery_4h,3125,0,50,1450,1
+CW-WV-0480,cell_macro,Lincoln County Macro 01,WV,054043,38.16031,-81.96855,generator_fixed,1835,0,230,5100,3
+CW-WV-0489,cell_macro,Marion County Macro 01,WV,054049,39.43237,-80.25764,battery_4h,2120,0,170,5700,3
+CW-WV-0494,cell_small,Marion County Small Cell 01,WV,054049,39.48103,-80.1441,none,2995,0,25,1600,1
+CW-WV-0527,cell_macro,Marshall County Macro 01,WV,054051,39.89841,-80.74414,generator_fixed,1590,0,310,7000,4
+CW-WV-0544,cell_macro,Mason County Macro 01,WV,054053,38.77562,-81.97892,generator_fixed,1995,0,280,7700,2
+CW-WV-0561,cell_macro,Mason County Macro 02,WV,054053,38.76661,-82.00975,none,1505,0,290,8900,2
+CW-WV-0562,cell_macro,Mineral County Macro 01,WV,054057,39.3475,-78.88345,battery_4h,1575,0,240,5000,2
+CW-WV-0570,cell_macro,Monongalia County Macro 01,WV,054061,39.69285,-79.89486,generator_fixed,1470,0,100,7200,3
+CW-WV-0641,cell_macro,Monongalia County Macro 02,WV,054061,39.54446,-79.95413,battery_4h,1090,1,280,10200,3
+CW-WV-0661,cell_small,Monongalia County Small Cell 01,WV,054061,39.66155,-79.80869,battery_4h,1990,0,40,2050,2
+CW-WV-0664,cell_small,Monongalia County Small Cell 02,WV,054061,39.68089,-80.31365,battery_4h,960,0,30,2650,2
+CW-WV-0678,cell_small,Monongalia County Small Cell 03,WV,054061,39.61435,-79.86793,none,1875,0,60,500,2
+CW-WV-0679,data_center,Monongalia County Data Center 01,WV,054061,39.64491,-80.07864,generator_fixed,1345,0,,322000,4
+CW-WV-0686,cell_macro,Monroe County Macro 01,WV,054063,37.51819,-80.43422,generator_fixed,2180,0,120,8300,2
+CW-WV-0694,cell_small,Monroe County Small Cell 01,WV,054063,37.48868,-80.52265,battery_4h,2550,1,25,300,1
+CW-WV-0745,cell_macro,Morgan County Macro 01,WV,054065,39.62649,-78.33602,battery_4h,1785,0,160,2700,4
+CW-WV-0769,cell_macro,Nicholas County Macro 01,WV,054067,38.20774,-80.87396,generator_portable,1410,0,120,2700,1
+CW-WV-0771,cell_macro,Nicholas County Macro 02,WV,054067,38.20039,-80.60416,generator_portable,1305,0,100,6500,4
+CW-WV-0773,broadcast_tx,Ohio County TV Transmitter 01,WV,054069,40.05426,-80.64606,generator_fixed,1465,0,1250,,4
+CW-WV-0787,cell_macro,Ohio County Macro 01,WV,054069,40.08117,-80.64186,battery_4h,1740,0,130,4400,2
+CW-WV-0788,cell_macro,Preston County Macro 01,WV,054077,39.52296,-79.83578,battery_4h,2760,0,290,6200,2
+CW-WV-0835,cell_macro,Roane County Macro 01,WV,054087,38.70202,-81.2292,generator_fixed,1605,0,140,7000,3
+CW-WV-0846,cell_macro,Summers County Macro 01,WV,054089,37.56138,-80.86992,battery_4h,1725,0,230,6800,3
+CW-WV-0868,cell_macro,Tyler County Macro 01,WV,054095,39.3903,-80.77235,none,2550,0,290,11700,1
+CW-WV-0885,cell_macro,Tyler County Macro 02,WV,054095,39.43654,-80.93855,battery_4h,1565,0,230,6500,1
+CW-WV-0908,cell_small,Tyler County Small Cell 01,WV,054095,39.45969,-80.70064,none,1555,0,60,450,1
+CW-WV-0919,cell_macro,Upshur County Macro 01,WV,054097,38.83296,-80.18058,generator_fixed,1920,0,220,7300,2
+CW-WV-0956,cell_macro,Wetzel County Macro 01,WV,054103,39.70141,-80.56275,generator_fixed,2795,0,170,7100,1
+CW-WV-0993,cell_small,Wood County Small Cell 01,WV,054107,39.27107,-81.25877,none,1955,1,45,1050,1

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "environmentName": { "value": "${AZURE_ENV_NAME}" },
+    "location": { "value": "${AZURE_LOCATION}" },
+    "principalId": { "value": "${AZURE_PRINCIPAL_ID}" },
+    "principalType": { "value": "${AZURE_PRINCIPAL_TYPE=User}" },
+    "consoleUserObjectIds": { "value": "${CONSOLE_USER_OBJECT_IDS=}" },
+    "decisionCapacity": { "value": "${DECISION_CAPACITY=100}" },
+    "llmCapacity": { "value": "${LLM_CAPACITY=50}" },
+    "nwsUserAgent": { "value": "${NWS_USER_AGENT}" },
+    "nwsAreas": { "value": "${NWS_AREAS=OH,IN,KY,WV,PA}" },
+    "apiExists": { "value": "${SERVICE_API_RESOURCE_EXISTS=false}" },
+    "ingestJobExists": { "value": "${SERVICE_INGEST_JOB_RESOURCE_EXISTS=false}" }
+  }
+}

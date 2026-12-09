@@ -1,0 +1,21 @@
+<div id="replay-status-body" {% if replay.state == 'running' %}hx-get="/ui/replay/status" hx-trigger="every 2s" hx-target="#replay-status"{% endif %}>
+  {% if error %}<div class="banner bad">{{ error }}</div>{% endif %}
+  {% if replay.state == 'idle' %}
+    <p class="muted">No replay has run in this web process.</p>
+  {% else %}
+    <div class="replay-status state-{{ replay.state }}">
+      <div><span class="badge">{{ replay.state | upper }}</span> {{ replay.file }} at {{ replay.speed }}×</div>
+      <div class="preview-bar"><i style="width: {{ replay.percent }}%"></i></div>
+      <div class="replay-numbers small">
+        <span>alerts <b class="mono">{{ replay.processed }}/{{ replay.total }}</b></span>
+        <span>sites lit <b class="mono">{{ replay.sites | length }}</b></span>
+        <span>AUTO <b class="mono">{{ replay.stats.get('decisions_auto', 0) }}</b></span>
+        <span>REVIEW <b class="mono">{{ replay.stats.get('decisions_review', 0) }}</b></span>
+        <span>LLM calls <b class="mono">{{ replay.stats.get('llm_calls', 0) }}</b></span>
+        <span>LLM avoided <b class="mono">{{ replay.stats.get('llm_calls_avoided', 0) }}</b></span>
+        {% if replay.stats.get('decision_failures') %}<span class="bad">failures <b class="mono">{{ replay.stats['decision_failures'] }}</b></span>{% endif %}
+      </div>
+      {% if replay.error %}<div class="banner bad">{{ replay.error }}</div>{% endif %}
+    </div>
+  {% endif %}
+</div>

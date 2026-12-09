@@ -1,0 +1,47 @@
+<div id="review">
+  <div class="panel-head">
+    <h3>Needs review <span class="muted">({% if total > decisions | length %}newest {{ decisions | length }} of {{ total }}{% else %}{{ total }}{% endif %})</span></h3>
+    <button class="btn small" hx-get="/ui/review" hx-target="#review" hx-swap="outerHTML">Refresh</button>
+  </div>
+  {% if notice %}<div class="banner ok">{{ notice }}</div>{% endif %}
+  {% if error %}<div class="banner bad">{{ error }}</div>{% endif %}
+
+  {% for d in decisions %}
+    <article class="review-item">
+      <header>
+        <span class="mono">{{ d.site_code }}</span> · {{ d.site_name }}
+        <span class="muted small">· {{ d.event }} · {{ d.created_utc | local_time }} ET</span>
+      </header>
+      <div class="review-facts">
+        <span>Proposed <span class="chip action-{{ d.action }}">{{ d.action | replace('_', ' ') }}</span></span>
+        <span>top p <b class="mono">{{ d.action_prob | prob }}</b></span>
+        <span>info sufficient <b class="mono">{{ d.info_sufficient_prob | prob }}</b></span>
+        <span>impact <b class="mono">{{ d.impact_score | prob }}</b>/3</span>
+        <span>power loss <b class="mono">{{ d.power_loss_prob | prob }}</b></span>
+      </div>
+      <div class="why small">
+        Why a human:
+        {% if d.action == 'cannot_tell' %}the model could not tell from the alert and site data.
+        {% elif d.info_sufficient_prob is not none and d.info_sufficient_prob < 0.6 %}the model judged the information insufficient.
+        {% elif d.action == 'dispatch_crew' %}crew dispatch always needs human approval.
+        {% else %}top probability is below the auto-execute threshold.{% endif %}
+      </div>
+      <div class="review-actions">
+        <form hx-post="/ui/review/{{ d.decision_id }}/approve" hx-target="#review" hx-swap="outerHTML" hx-disabled-elt="find button">
+          <button class="btn primary" type="submit">Approve {{ d.action | replace('_', ' ') }}</button>
+        </form>
+        <form class="override" hx-post="/ui/review/{{ d.decision_id }}/override" hx-target="#review" hx-swap="outerHTML" hx-disabled-elt="find button">
+          <select name="action" aria-label="Override action">
+            {% for option in options if option != d.action %}
+              <option value="{{ option }}">{{ option | replace('_', ' ') }}</option>
+            {% endfor %}
+          </select>
+          <input name="note" maxlength="1000" placeholder="Why? (saved with the eval case)" aria-label="Override note">
+          <button class="btn" type="submit">Override</button>
+        </form>
+      </div>
+    </article>
+  {% else %}
+    <p class="muted pad">The review queue is empty.</p>
+  {% endfor %}
+</div>

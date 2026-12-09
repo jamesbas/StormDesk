@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}StormDesk{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='leaflet/leaflet.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', path='app.css') }}?v={{ asset_version }}">
+  <script src="{{ url_for('static', path='htmx/htmx.min.js') }}" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true"></span>StormDesk
+      <span class="brand-sub">Contoso Wireless &amp; Broadcasting · NOC</span>
+    </a>
+    <nav class="topnav">
+      <a href="/" class="{{ 'active' if active == 'console' }}">Console</a>
+      <a href="/admin" class="{{ 'active' if active == 'admin' }}">Admin</a>
+    </nav>
+    <div class="replay-pill" hx-get="/ui/replay/pill" hx-trigger="load, every 3s"></div>
+    <div class="tagline">Decision 1.1 decides · GPT-6.2 Sol explains · Decision 1.1 verifies</div>
+  </header>
+
+  <main class="{% block main_class %}{% endblock %}">{% block main %}{% endblock %}</main>
+
+  <footer class="disclaimer">
+    Demo only. Fictional sites. Official warnings come from the National Weather Service.
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

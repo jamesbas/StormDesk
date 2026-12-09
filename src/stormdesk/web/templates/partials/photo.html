@@ -1,0 +1,15 @@
+<div id="photo">
+  <div class="panel-head"><h3>Field photo check <span class="muted small">one multimodal Decision 1.1 call, five answers</span></h3></div>
+  {% if not decision_ready %}<div class="banner warn">FOUNDRY_ENDPOINT is not configured.</div>{% endif %}
+  <form class="photo-form" hx-post="/ui/photo" hx-encoding="multipart/form-data" hx-target="#photo-result" hx-disabled-elt="find button">
+    <label>Photo (JPEG or PNG, ≤ 4 MB)
+      <input type="file" name="photo" accept="image/jpeg,image/png" required>
+    </label>
+    <label>Site code (optional)
+      <input name="site_code" placeholder="CW-OH-0412" maxlength="20">
+    </label>
+    <button class="btn primary" type="submit">Check photo</button>
+  </form>
+  <p class="muted small pad">Use your own photos, licensed images, or synthetic images labeled as synthetic. Photos are not stored.</p>
+  <div id="photo-result"></div>
+</div>

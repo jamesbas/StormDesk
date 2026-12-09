@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+# StormDesk (docs/SPEC.md §2.4). `azd up` = provision infra/ + deploy both services + postdeploy
+# db-init job (SQL is private: the bootstrap runs inside the Container Apps VNet).
+name: stormdesk
+
+infra:
+  provider: bicep
+  path: infra
+  module: main
+
+services:
+  # Both services build the root Dockerfile. Images are built in ACR, so local Docker is not required.
+  # Container definitions (env, probes, command, schedule) live in infra/modules/containerapps.bicep;
+  # `azd deploy` only swaps the image.
+  api:
+    project: .
+    host: containerapp
+    language: docker
+    docker:
+      path: Dockerfile
+      context: .
+      remoteBuild: true
+  ingest-job:
+    project: .
+    host: containerapp
+    language: docker
+    docker:
+      path: Dockerfile
+      context: .
+      remoteBuild: true
+
+hooks:
+  postdeploy:
+    windows:
+      shell: pwsh
+      run: ./infra/hooks/postdeploy.ps1
+      interactive: false
+      continueOnError: false
+    posix:
+      shell: sh
+      run: ./infra/hooks/postdeploy.sh
+      interactive: false
+      continueOnError: false

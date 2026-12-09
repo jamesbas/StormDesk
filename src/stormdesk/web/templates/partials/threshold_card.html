@@ -1,0 +1,26 @@
+<div id="threshold-card">
+  {% if notice %}<div class="banner ok">{{ notice }}</div>{% endif %}
+  <form class="threshold-form" hx-post="/admin/threshold" hx-target="#threshold-card" hx-swap="outerHTML" hx-disabled-elt="find button">
+    <label for="threshold">auto_threshold</label>
+    <input type="range" id="threshold" name="threshold" min="0.50" max="0.99" step="0.01"
+           value="{{ '%.2f' | format(policy.auto_threshold) }}"
+           oninput="this.form.elements.threshold_value.value = Number(this.value).toFixed(2)"
+           hx-get="/admin/threshold/preview" hx-trigger="input changed delay:150ms" hx-target="#threshold-preview">
+    <output name="threshold_value" class="mono big">{{ '%.2f' | format(policy.auto_threshold) }}</output>
+    <button class="btn primary" type="submit">Save as v{{ (versions | map(attribute='version') | max) + 1 if versions else 1 }}</button>
+  </form>
+  <div id="threshold-preview">{% include "partials/threshold_preview.html" %}</div>
+  <table class="grid versions">
+    <thead><tr><th>site_impact version</th><th>auto_threshold</th><th>Active</th><th>Created (ET)</th></tr></thead>
+    <tbody>
+      {% for v in versions[:8] %}
+        <tr class="{{ 'active-row' if v.is_active }}">
+          <td class="mono">v{{ v.version }}</td>
+          <td class="mono">{{ '%.2f' | format(v.auto_threshold) }}</td>
+          <td>{{ '●' if v.is_active else '' }}</td>
+          <td class="mono">{{ v.created_utc | local_time }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

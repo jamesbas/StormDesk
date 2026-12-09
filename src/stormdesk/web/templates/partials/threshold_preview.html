@@ -1,0 +1,19 @@
+<div class="preview">
+  {% if preview.total %}
+    <div class="preview-bar" title="automation rate">
+      <i style="width: {{ (preview.automation_rate * 100) | round }}%"></i>
+    </div>
+    <p>
+      At <b class="mono">{{ '%.2f' | format(preview.threshold) }}</b>,
+      <b>{{ preview.automation_rate | pct }}</b> of {{ preview.total }} stored decisions would run automatically
+      ({{ preview.automated }}); the rest go to the review queue.
+    </p>
+    <p class="small">
+      Among those automated, humans have confirmed <b>{{ preview.automated_confirmed }}</b>
+      and corrected <b class="{{ 'bad' if preview.automated_corrected }}">{{ preview.automated_corrected }}</b>
+      (known automation errors). Run <code>eval/run_eval.py</code> for the full labeled trade-off table.
+    </p>
+  {% else %}
+    <p class="muted">No site_impact decisions yet: run a replay to see the automation trade-off.</p>
+  {% endif %}
+</div>

@@ -1,0 +1,35 @@
+<div id="economics" hx-get="/ui/economics" hx-trigger="every 5s" hx-swap="outerHTML">
+  <div class="panel-head"><h3>Economics</h3></div>
+  <div class="econ-hero">
+    <div><b>{{ econ.decision.calls }}</b><span>Decision 1.1 calls</span></div>
+    <div class="vs">vs</div>
+    <div><b>{{ econ.llm.calls }}</b><span>GPT-6.2 Sol calls</span></div>
+    <div class="avoided"><b>{{ econ.llm_avoided }}</b><span>LLM calls avoided</span></div>
+  </div>
+  <table class="grid econ">
+    <thead><tr><th></th><th>Calls</th><th>p50</th><th>p95</th><th>Avg</th><th>Input tokens</th><th>Output tokens</th><th>Est. cost</th></tr></thead>
+    <tbody>
+      {% for label, s in [('Decision 1.1', econ.decision), ('GPT-6.2 Sol', econ.llm)] %}
+        <tr>
+          <th>{{ label }}</th>
+          <td class="mono">{{ s.calls }}</td>
+          <td class="mono">{{ s.p50_ms | ms }}</td>
+          <td class="mono">{{ s.p95_ms | ms }}</td>
+          <td class="mono">{{ s.avg_ms | ms }}</td>
+          <td class="mono">{{ '{:,}'.format(s.in_tokens) }}</td>
+          <td class="mono">{{ '{:,}'.format(s.out_tokens) if s.out_tokens else '–' }}</td>
+          <td class="mono">{{ s.cost | money }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p class="small">Total estimated cost: <b class="mono">{{ econ.total_cost | money }}</b></p>
+  <p class="muted small">
+    Unit prices come from configuration:
+    Decision ${{ settings.decision_price_per_1m_input if settings.decision_price_per_1m_input is not none else '?' }}/1M input,
+    LLM ${{ settings.llm_price_per_1m_input if settings.llm_price_per_1m_input is not none else '?' }}/1M input +
+    ${{ settings.llm_price_per_1m_output if settings.llm_price_per_1m_output is not none else '?' }}/1M output.
+    Decision calls include grounding checks and photo checks. Auto-refreshes every 5 s.
+  </p>
+  <p class="tagline-quote">“Decision model for the hundreds of choices, LLM for the handful of words that matter.”</p>
+</div>
