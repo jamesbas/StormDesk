@@ -82,16 +82,20 @@ class ReplayController:
         return self._task is not None and not self._task.done()
 
     def start(self, request: ReplayRequest) -> ReplayStatus:
+        """Schedule a replay on the running event loop (call from async code only)."""
         if self.running:
             raise ReplayError("a replay is already running; stop it first")
-        self.status = ReplayStatus(
+        loop = asyncio.get_running_loop()  # fails loudly outside the event loop
+        status = ReplayStatus(
             state="running",
             file=request.file.name,
             speed=request.speed,
             started_utc=datetime.now(UTC),
         )
-        self._task = asyncio.create_task(self._run(request, self.status))
-        return self.status
+        # Publish the status only once the task exists, so a failure can't leave "running".
+        self._task = loop.create_task(self._run(request, status))
+        self.status = status
+        return status
 
     async def _run(self, request: ReplayRequest, status: ReplayStatus) -> None:
         try:

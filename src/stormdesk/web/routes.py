@@ -368,13 +368,15 @@ def replay_pill(request: Request, services: Services) -> HTMLResponse:
 
 
 @router.post("/admin/replay/start", response_class=HTMLResponse)
-def admin_replay_start(
+async def admin_replay_start(
     request: Request,
     services: Services,
     file: Annotated[str, Form()],
     speed: Annotated[float, Form(gt=0, le=1000)],
     keep_ids: Annotated[bool, Form()] = False,
 ) -> HTMLResponse:
+    # async on purpose: starting the replay schedules a task on the server's event loop. A sync
+    # endpoint runs in a worker thread with no loop, which left a phantom "RUNNING 0/0" replay.
     path = next((p for p in services.replay_files() if p.name == file), None)
     if path is None:
         return _replay_status(request, services, error=f"unknown replay file {file!r}")

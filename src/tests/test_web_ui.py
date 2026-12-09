@@ -1,4 +1,5 @@
 import asyncio
+import time
 from pathlib import Path
 
 import pytest
@@ -117,3 +118,50 @@ def test_replay_controller_runs_one_replay_at_a_time_and_reports_outcomes() -> N
         return seen
 
     assert asyncio.run(scenario()) == ["running", "finished 100%", "stopped", "failed: boom"]
+
+
+def test_replay_start_endpoint_actually_runs_the_replay(tmp_path: Path) -> None:
+    """Regression: the start endpoint ran in a worker thread with no event loop, so the replay
+    task was never created and the console showed RUNNING 0/0 forever."""
+    (tmp_path / "derecho.json").write_text("{}", encoding="utf-8")
+    settings = Settings(
+        _env_file=None, sql_server="sql.example", replay_file=tmp_path / "derecho.json"
+    )
+    services = AppServices(settings)
+    services.decider = object()  # type: ignore[assignment]  # only checked for "configured"
+    seen: list[ReplayRequest] = []
+
+    async def runner(request: ReplayRequest, status: ReplayStatus) -> None:
+        seen.append(request)
+        status.total = status.processed = 2
+
+    services.replay = ReplayController(runner)
+    app = create_app()
+    from stormdesk.config import get_settings
+
+    app.dependency_overrides[get_settings] = lambda: settings
+    app.dependency_overrides[get_services] = lambda: services
+
+    with TestClient(app) as client:
+        response = client.post("/admin/replay/start", data={"file": "derecho.json", "speed": "10"})
+        assert response.status_code == 200
+        for _ in range(50):
+            if services.replay.status.state != "running":
+                break
+            time.sleep(0.02)
+
+    assert services.replay.status.state == "finished"
+    assert (services.replay.status.processed, services.replay.status.total) == (2, 2)
+    assert [(r.file.name, r.speed) for r in seen] == [("derecho.json", 10.0)]
+
+
+def test_replay_start_outside_an_event_loop_fails_without_a_phantom_running_state() -> None:
+    async def runner(request: ReplayRequest, status: ReplayStatus) -> None:
+        return None
+
+    controller = ReplayController(runner)
+
+    with pytest.raises(RuntimeError, match="no running event loop"):
+        controller.start(ReplayRequest(Path("a.json"), 10))
+
+    assert controller.status.state == "idle"
